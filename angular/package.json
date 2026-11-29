@@ -1,0 +1,27 @@
+{
+  "name": "angular",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.3.1",
+  "scripts": {
+    "list": "training-kit list",
+    "dev": "training-kit dev",
+    "slides": "training-kit slides",
+    "site": "training-kit site",
+    "build": "training-kit build",
+    "build:fast": "training-kit build --no-pdf",
+    "check": "training-kit check"
+  },
+  "devDependencies": {
+    "@astrojs/starlight": "^0.43.1",
+    "@emmanueldemey/training-kit": "^0.3.0",
+    "@slidev/cli": "53.1.0",
+    "@slidev/theme-default": "^0.25.0",
+    "@slidev/theme-seriph": "^0.25.0",
+    "astro": "^7.4.13",
+    "sharp": "^0.35.3"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

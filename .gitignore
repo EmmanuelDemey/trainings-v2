@@ -13,7 +13,7 @@ node_modules/
 dist/
 training/dist/
 training/index.html
-# Unified build output (scripts/build-all.mjs)
+# Build output of the training-kit projects
 build/
 
 # Vitest 5 centralises its artifacts (blob reports, attachments, failure

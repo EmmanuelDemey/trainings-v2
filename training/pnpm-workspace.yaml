@@ -6,8 +6,7 @@ autoInstallPeers: true
 # strictDepBuilds is on by default since v11: a dependency that has a build
 # script and is neither allowed nor denied fails the install. These three were
 # already skipped under pnpm 10 (`ignoredBuilds` in node_modules/.modules.yaml)
-# — the decks build without them, and the Chromium the PDF export needs is
-# installed explicitly by scripts/build-all.mjs.
+# — the decks build without them.
 allowBuilds:
   esbuild: false
   playwright-chromium: false
