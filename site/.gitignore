@@ -20,8 +20,7 @@ pnpm-debug.log*
 # macOS-specific files
 .DS_Store
 
-# Generated from the workshop READMEs by `npm run sync` — the source of truth is
-# training/chapters/*/tp/, never these files.
-src/content/docs/angular/
-# The workshop folders packed for the online editor, by the same script.
+# Generated from the workshop READMEs by `npm run sync` (src/content/docs/<slug>/,
+# one line per training of scripts/trainings.mjs — none at the moment), and the
+# workshop folders packed for the online editor, by the same script.
 public/playgrounds/

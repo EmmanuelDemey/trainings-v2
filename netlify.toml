@@ -100,6 +100,3 @@
   # The home page — the training picker.
   [[plugins.inputs.audits]]
     path = ""
-
-  [[plugins.inputs.audits]]
-    path = "angular"

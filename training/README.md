@@ -3,11 +3,11 @@
 Afin de lancer une formation, il suffit de lancer la commande suivante 
 
 ```shell
-pnpm run dev angular.md
+pnpm run dev vuejs.md
 ```
 
 Pour générer le PDF 
 
 ```shell
-pnpm run export angular.md
+pnpm run export vuejs.md
 ```

@@ -6,6 +6,7 @@ workshops** (plain folders, one per exercise), plus the site that publishes them
 ```
 javascript/          the JavaScript training — a training-kit project, its own Netlify site
 vuejs-advanced/      the Advanced Vue.js training — a training-kit project, its own Netlify site
+angular/             the Angular training — a training-kit project, its own Netlify site
 react/               the React training, 3 days — a training-kit project, its own Netlify site
 zod/                 the Zod training, half a day — a training-kit project, its own Netlify site
 typescript/          the TypeScript training, 2 days — a training-kit project, its own Netlify site
@@ -32,7 +33,7 @@ site/                the workshops site of the other trainings (Astro + Starligh
 scripts/             the build that assembles it
 ```
 
-`javascript/`, `vuejs-advanced/`, `react/`, `zod/`, `typescript/`, `typescript-react/`, `vitest/`, `a11y/`, `greenit/`, `elasticsearch/`, `elastic-security/`, `opensearch/`, the three `tanstack-query-*/` and the two `sentry-*/` trainings are
+`javascript/`, `vuejs-advanced/`, `angular/`, `react/`, `zod/`, `typescript/`, `typescript-react/`, `vitest/`, `a11y/`, `greenit/`, `elasticsearch/`, `elastic-security/`, `opensearch/`, the three `tanstack-query-*/` and the two `sentry-*/` trainings are
 built by [training-kit](https://www.npmjs.com/package/@emmanueldemey/training-kit):
 each folder is self-contained (its own `package.json`, lockfile and
 `netlify.toml`), and its README says how to write, build and deploy it. The three
@@ -55,13 +56,13 @@ It produces a single deployable folder:
 ```
 build/
   index.html          the workshops site
-  angular/            its workshop pages
+  <slug>/             its workshop pages
   slides/
-    angular/          the Slidev deck
+    <slug>/           the Slidev deck
   downloads/                    all linked from the training's Resources page
-    angular-slides.pdf          the deck, exported
-    angular-workshops.pdf       the TPs, as one printable handbook
-    angular-participants.zip    the two PDFs + the workshop folders, no solutions
+    <slug>-slides.pdf           the deck, exported
+    <slug>-workshops.pdf        the TPs, as one printable handbook
+    <slug>-participants.zip     the two PDFs + the workshop folders, no solutions
   _redirects          SPA fallback, one rule per deck
 ```
 
@@ -93,17 +94,17 @@ per-training menu all read from it. Three things are still written by hand:
 - a Lighthouse audit path in [`netlify.toml`](netlify.toml), if you want the new
   overview scored with the others.
 
-Each training is its own space on the site: inside `/angular/` the menu shows
-the Angular workshops and nothing else, with one link back to the picker. That
+Each training is its own space on the site: inside `/<slug>/` the menu shows
+that training's workshops and nothing else, with one link back to the picker. That
 narrowing lives in
 [`site/src/starlightRouteData.js`](site/src/starlightRouteData.js).
 
-**Angular** is published here. The other decks
+**No training is published here any more**: Angular, the last one, moved to its
+own training-kit project in `angular/`. `TRAININGS` is empty, and the other decks
 under `training/` are still built one at a time with `pnpm run dev <deck>.md`.
 
-`solutions` is optional: the Angular workshops build a single project the learner
-creates with `ng new`, so there is nothing to hand out per exercise, and the
-Resources page drops the ZIP link on its own.
+`solutions` is optional: a training without it gets no solutions ZIP, the
+Resources page drops the link on its own.
 
 ## Deploying
 
@@ -149,8 +150,8 @@ Two build plugins run on every deploy, both declared in the root
   in a few seconds. External links are not checked, and the hosts the Slidev
   decks pull their fonts from are skipped so a slow third party cannot fail a
   deploy.
-- **`@netlify/plugin-lighthouse`** audits the home page and the Angular
-  overview on the live deploy and posts the scores to the deploy summary. It is
+- **`@netlify/plugin-lighthouse`** audits the home page on the live
+  deploy and posts the scores to the deploy summary. It is
   report-only; `netlify.toml` shows how to turn it into a gate.
 
 Two things are collected through **Netlify Forms**, and both need form detection

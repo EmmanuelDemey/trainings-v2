@@ -15,7 +15,7 @@ build **one** application: a browser for the Star Wars characters, from
 
 ## One project, six workshops
 
-Unlike the other trainings on this site, these workshops are **not** standalone:
+Unlike most trainings, these workshops are **not** standalone:
 workshop 2 continues workshop 1's project, and so on. There is no starter folder
 per exercise, because the first exercise *is* creating the project — with the
 CLI, which is how every Angular project starts.
