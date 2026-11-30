@@ -24,8 +24,7 @@ Seven objectives, one per block of slides: keyboard, focusable elements and
 tab order, tabindex and JavaScript, skip link and focus indicator, focus trap,
 then the visual block: zoom and preferences, contrast.
 Each WCAG criterion comes with its RGAA 4.1.2 equivalent, for the French audits.
-The workshop at the end covers the skip link, the focus indicator, and a
-reflow check at 320 px.
+The workshop at the end covers the skip link and the focus indicator.
 -->
 
 ---
@@ -294,8 +293,8 @@ everything else: they zoom, enlarge the text, change the colours.
 <!--
 Bridge from the focus indicator to the rest of the visual criteria. All of
 these are tested with the eyes and the DevTools, not the screen reader.
-Workshop 03 ends with a check of the page at 400 % and with the preferences
-emulated.
+Demo them live on Genea11y: zoom to 400 %, then emulate the preferences in
+the Rendering panel.
 -->
 
 ---
@@ -566,8 +565,8 @@ table { font-size: 0.85em; }
 
 <!--
 Recap of the chapter, and the manual test the participants will run on their
-own pages. Transition: workshop 03 applies three lines of this table — the
-skip link, the visible focus and the reflow at 320 px — on the Genea11y pages, graded with
+own pages. Transition: workshop 03 applies two lines of this table — the skip
+link and the visible focus — on the Genea11y pages, graded with
 `pnpm run verify --dir workshops --tp 03`. The focus trap waits for chapter 07
 and workshop 07.
 -->
@@ -646,8 +645,8 @@ layout: cover
 
 # Workshop 03
 
-## Focus, skip link and reflow
+## Focus and skip link
 
 <!--
-Transition: workshop 03 adds the skip link, a visible focus style and a layout that reflows at 320 px to both pages. `pnpm run verify --tp 03` checks them; then Tab through the page by hand. Next chapter: semantic HTML — the landmarks, the navigation and the table of the same app.
+Transition: workshop 03 adds the skip link and a visible focus style to both pages. `pnpm run verify --tp 03` checks them; then Tab through the page by hand. Next chapter: semantic HTML — the landmarks, the navigation and the table of the same app.
 -->

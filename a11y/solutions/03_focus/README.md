@@ -1,4 +1,4 @@
-# TP 3 — Focus, skip link and reflow — the solution
+# TP 3 — Focus and skip link — the solution
 
 > The worked answer of `workshops/03_focus/`. Compare **after** trying: diff the
 > two folders to see every change.
@@ -26,8 +26,3 @@ Most often:
   the light-theme blue, 5.3:1 on the dark one.
 - **Testing with the mouse**: ask everyone to put the mouse aside for the
   whole check.
-- **The reflow is fixed with `overflow-x: hidden`** on the `<body>`: the
-  scrollbar goes, and the content is cut instead. `verify` still reports the
-  wide `<main>`. The fix is a maximum width, not a hidden overflow.
-- **Testing the reflow by shrinking the window**: most desktop browsers stop
-  at about 500 px. Use the device toolbar at 320 px, or zoom to 400 %.

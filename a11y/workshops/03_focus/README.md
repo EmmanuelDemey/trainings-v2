@@ -1,22 +1,18 @@
-# TP 3 — Focus, skip link and reflow
+# TP 3 — Focus and skip link
 
-> Let keyboard users skip the header, always see where the focus is — and keep
-> the page readable for the users who zoom it to 400 %.
+> Let keyboard users skip the header, and always see where the focus is.
 
-**Duration**: 45 min (20 min for the focus, 10 min for the reflow, 15 min to check by hand and with `verify`) · **Chapter**: 3 — Focus and keyboard
+**Duration**: 30 min (20 min for the steps, 10 min to check by hand and with `verify`) · **Chapter**: 3 — Focus, keyboard and visual design
 
 ## Goal
 
-Chapter 3 — Two things every keyboard user needs before anything else, and one
-every low vision user needs:
+Chapter 3 — Two things every keyboard user needs before anything else:
 
 - a **skip link**, the first thing Tab reaches, that jumps over the header to
   the content (WCAG 2.4.1 Bypass Blocks, level A);
 - a **visible focus indicator** of our own on links and buttons, contrasted
   enough to be seen on every background (WCAG 2.4.7 Focus Visible, AA, and
-  1.4.11 Non-text Contrast, AA);
-- a layout that **reflows** at 320 CSS px wide — the width of a 1280 px screen
-  zoomed to 400 % — without a horizontal scrollbar (WCAG 1.4.10 Reflow, AA).
+  1.4.11 Non-text Contrast, AA).
 
 **Files:** `index.html`, `create.html`, `style.css`. The `TODO workshop 3`
 comments mark the places.
@@ -29,8 +25,7 @@ npx serve .
 ```
 
 Click in the address bar, then press **Tab** a few times. Where does the focus
-go first? Can you see it on the blue header? Then zoom the page to **400 %**
-(Ctrl / Cmd and +): can you read a line without scrolling sideways?
+go first? Can you see it on the blue header?
 
 ## The workshop at a glance
 
@@ -38,7 +33,6 @@ go first? Can you see it on the blue header? Then zoom the page to **400 %**
 |---|---|---|---|
 | 1 | A skip link, first in the `<body>`, hidden until focused | `index.html`, `create.html`, `style.css` | The first Tab shows it; Enter puts the focus in `<main>` |
 | 2 | A `:focus-visible` outline of our own, 3:1 on every background | `style.css` | The focus is visible on the white page **and** the blue header |
-| 3 | A layout that reflows at 320 px | `style.css` (the `main` rule) | No horizontal scrollbar at 400 % zoom |
 
 ## Steps
 
@@ -109,27 +103,6 @@ next Tab to the first link after the header.
 → **Done when** you can Tab through both pages and always see where you are,
 including on the blue header.
 
-### 3. A page that reflows
-
-1. Open the DevTools device toolbar, and set the width to **320 px** (or zoom
-   a 1280 px window to 400 %). A horizontal scrollbar appears: the content is
-   960 px wide, whatever the screen.
-2. In `style.css`, find the `main` rule. Its `width: var(--max-width)` is a
-   **fixed** width. Make it a **maximum** instead, and let it shrink:
-
-   ```css
-   max-width: var(--max-width);
-   width: 100%;
-   ```
-
-3. Reload at 320 px: one column, no sideways scrolling. Check `create.html`
-   too.
-
-A data table may still scroll on its own at that width: WCAG 1.4.10 allows it
-for content that needs two dimensions. The page around it may not.
-
-→ **Done when** neither page scrolls sideways at 320 px.
-
 ## Checking your work
 
 **By hand.** Reload, press Tab: the skip link appears at the top left. Press
@@ -155,8 +128,7 @@ On both `index.html` and `create.html`, it checks that:
 - Enter on it moves the focus into `<main>`.
 
 And on `index.html`, that a header link focused from the keyboard shows **your**
-outline: at least 2px, and not the browser default (`auto`). Last, at 320 px
-wide, that nothing but a data table overflows the window, on both pages.
+outline: at least 2px, and not the browser default (`auto`).
 
 A `KO` line says what it found instead, for example `-> <a> "Home"` when the
 first Tab lands on the Home link.
@@ -177,14 +149,13 @@ of this list.
 - [ ] The first Tab, on both pages, shows "Skip to main content"
 - [ ] Enter on it, then Tab: the focus is on the first link after the header
 - [ ] Every link and button shows a contrasted ring, on the header too
-- [ ] At 400 % zoom, both pages read in one column
 
 **You can explain**
 
 - [ ] Why `display: none` cannot hide a skip link
 - [ ] Why `<main>` needs `tabindex="-1"`, and why `-1` rather than `0`
 - [ ] `:focus` versus `:focus-visible`
-- [ ] Which WCAG criterion each of the three steps fixes
+- [ ] Which WCAG criterion each of the two steps fixes
 
 ## Going further
 

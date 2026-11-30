@@ -69,8 +69,8 @@ criteria — chapter 02 details the gap.
 | **Day 1** · morning | 9:00 | **00** — Introduction · DOM reminders | — |
 | | 9:35 | **01** — Why accessibility · impairments · assistive technologies | 10:10 · Workshop 01 — Screen readers (45 min) |
 | | 11:10 | **02** — Standards and legal obligations | 11:45 · Workshop 02 — A manual audit (45 min) |
-| **Day 1** · afternoon | 13:45 | **03** — Focus, keyboard and visual design | 14:40 · Workshop 03 — Focus, skip link, reflow (45 min) |
-| | 15:40 | **04** — Semantic HTML | 16:35 · Workshop 04 — Semantic HTML (40 min) |
+| **Day 1** · afternoon | 13:45 | **03** — Focus, keyboard and visual design | 14:40 · Workshop 03 — Focus and skip link (30 min) |
+| | 15:25 | **04** — Semantic HTML | 16:20 · Workshop 04 — Semantic HTML (40 min) |
 | **Day 2** · morning | 9:05 | **05** — Accessible forms | 9:35 · Workshop 05 — Accessible forms (1 h) |
 | | 10:50 | **06** — ARIA | 11:20 · Workshop 06 — A custom ARIA radio group (40 min) |
 | | 12:00 | **07** — Complex components | 13:55 · Workshop 07 — A modal dialog (50 min) |
@@ -79,7 +79,7 @@ criteria — chapter 02 details the gap.
 | | 16:40 | **10** — Frameworks and libraries | — |
 | | 17:00 | **11** — Conclusion · retro | — |
 
-**Workshop N goes with chapter N.** 9:00 – 17:30 · lunch 12:30 – 13:45 · breaks 10:55 and 15:25 (day 1), 10:35 and 16:00 (day 2) · day 1 ends with 15 min of buffer and questions
+**Workshop N goes with chapter N.** 9:00 – 17:30 · lunch 12:30 – 13:45 · breaks 10:55 and 15:10 (day 1), 10:35 and 16:00 (day 2) · day 1 ends with 30 min of buffer and questions
 
 <style>
 table { font-size: 0.7em; }
