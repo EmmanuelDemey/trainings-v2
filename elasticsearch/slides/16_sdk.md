@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 16 - Developing with Elasticsearch
@@ -235,9 +236,10 @@ it('creates an index', async () => {
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 12
+# Workshop 12 — Develop with an SDK, test with Testcontainers
 
-## Develop with an SDK, test with Testcontainers
+workshops/12_sdk/

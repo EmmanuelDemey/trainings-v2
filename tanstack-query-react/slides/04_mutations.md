@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 04 - Mutations and callbacks
@@ -115,9 +116,10 @@ const pendingTitles = useMutationState({
   `['issues', 'delete']`
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 04
+# Workshop 04 — Mutations
 
-## Mutations
+workshops/04_mutations/

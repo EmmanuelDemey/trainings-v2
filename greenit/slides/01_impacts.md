@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 01 - The environmental impacts of digital
@@ -223,12 +224,13 @@ environmental impacts **over its whole life cycle**, from the **need** to the
 -->
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 01
+# Workshop 01 — Your digital footprint
 
-## Your digital footprint
+workshops/01_footprint/
 
 `workshops/01_footprint`
 

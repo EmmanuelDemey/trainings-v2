@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 19 - Data retention and ILM
@@ -301,9 +302,10 @@ POST /.ds-logs-parkki-default-2026.01.15-000003/_ilm/retry
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 15
+# Workshop 15 — ILM and data retention
 
-## ILM and data retention
+workshops/15_ilm_retention/

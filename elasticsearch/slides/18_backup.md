@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 18 - Snapshots and upgrades
@@ -344,9 +345,10 @@ GET /_cluster/health?wait_for_status=green&timeout=10m
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 14
+# Workshop 14 — Snapshots and restore
 
-## Snapshots and restore
+workshops/14_snapshots/

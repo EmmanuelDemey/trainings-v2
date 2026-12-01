@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 01 - Queries and query keys
@@ -220,9 +221,10 @@ return (
   `isPending && isFetching`, and is `false` for a disabled query
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 01
+# Workshop 01 — First queries
 
-## First queries
+workshops/01_first_queries/

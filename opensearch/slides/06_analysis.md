@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 6 - Text analysis
@@ -185,9 +186,10 @@ Typical case — **prefix autocompletion**:
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 4
+# Workshop 4 — Text analysis
 
-## Text analysis
+workshops/04_analysis/

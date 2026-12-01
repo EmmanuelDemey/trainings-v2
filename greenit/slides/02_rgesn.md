@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 02 - RGESN and the REEN law
@@ -137,12 +138,13 @@ The value is not the score: it is the plan. A low score with a credible plan bea
 -->
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 02
+# Workshop 02 — A RGESN self-assessment
 
-## A RGESN self-assessment
+workshops/02_rgesn_assessment/
 
 `workshops/02_rgesn_assessment`
 

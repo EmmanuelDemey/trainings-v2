@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 34 - RAG and Agent Builder
@@ -354,9 +355,10 @@ POST /_security/api_key
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 21
+# Workshop 21 — Building a hybrid semantic search application
 
-## Building a hybrid semantic search application
+workshops/21_hybrid_search_app/

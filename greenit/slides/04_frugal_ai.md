@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 04 - Frugal AI
@@ -114,12 +115,13 @@ Mention the agentic IDEs the participants may use: their footprint is that of ma
 -->
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 03
+# Workshop 03 — Does this feature need AI?
 
-## Does this feature need AI?
+workshops/03_frugal_ai/
 
 `workshops/03_frugal_ai`
 

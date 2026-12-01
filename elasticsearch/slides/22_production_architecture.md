@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 22 - Production architecture
@@ -365,9 +366,10 @@ PUT /orders/_ccr/follow
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 18
+# Workshop 18 — Advanced architecture and production
 
-## Advanced architecture and production
+workshops/18_production_architecture/

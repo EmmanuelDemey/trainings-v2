@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 23 - Monitoring
@@ -413,9 +414,10 @@ One JSON line (ECS) in `<cluster>_index_search_slowlog.json`:
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 19
+# Workshop 19 — Monitoring
 
-## Monitoring
+workshops/19_monitoring/

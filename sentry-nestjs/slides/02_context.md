@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 02 - Context, grouping, filtering and PII
@@ -108,9 +109,10 @@ Sentry.init({
 - Server-side scrubbing in the project settings is the **second** net, not the first
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 02
+# Workshop 02 — Context & filtering
 
-## Context & filtering
+workshops/02_context_filtering/

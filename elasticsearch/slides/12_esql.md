@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 12 - ES|QL
@@ -320,9 +321,10 @@ GET /_query/async/<id>
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 7
+# Workshop 7 — ES|QL: exploring logs with pipes
 
-## ES|QL: exploring logs with pipes
+workshops/07_esql/

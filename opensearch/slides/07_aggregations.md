@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 7 - Aggregations
@@ -205,9 +206,10 @@ POST /restaurants/_search
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 5
+# Workshop 5 — Aggregations
 
-## Aggregations
+workshops/05_aggregations/

@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 07 - Continuous monitoring
@@ -88,12 +89,13 @@ Running a browser in the CI has its own footprint: measure the main journeys, no
 - Include it in the **statement of eco-design** (RGESN) and its update
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 05
+# Workshop 05 — An environmental budget in the CI
 
-## An environmental budget in the CI
+workshops/05_budget/
 
 `workshops/05_budget`
 

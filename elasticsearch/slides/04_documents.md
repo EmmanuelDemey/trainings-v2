@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 4 - Documents
@@ -379,17 +380,19 @@ DELETE /_all
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 2
+# Workshop 2 — Getting started: indexing and basic search
 
-## Getting started: indexing and basic search
+workshops/02_indexing_search/
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 3
+# Workshop 3 — Documents and bulk
 
-## Documents and bulk
+workshops/03_documents_bulk/

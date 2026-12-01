@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 24 - Alerting
@@ -353,9 +354,10 @@ DELETE /_watcher/watch/app_errors
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 20
+# Workshop 20 — Alerting
 
-## Alerting
+workshops/20_alerting/

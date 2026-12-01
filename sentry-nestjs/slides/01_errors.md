@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 01 - Capturing errors
@@ -221,9 +222,10 @@ export class UserGuard implements CanActivate {
 - `Sentry.getGlobalScope().setTag(…)` — every request: the region, the pod
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 01
+# Workshop 01 — First errors
 
-## First errors
+workshops/01_first_errors/

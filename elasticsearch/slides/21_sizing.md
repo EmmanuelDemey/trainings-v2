@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 21 - Sizing and performance
@@ -423,9 +424,10 @@ GET /_cat/thread_pool/search,write?v&h=node_name,name,active,queue,rejected
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 17
+# Workshop 17 — Sizing and performance
 
-## Sizing and performance
+workshops/17_sizing_performance/

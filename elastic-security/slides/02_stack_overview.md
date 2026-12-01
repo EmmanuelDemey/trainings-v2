@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 02 - Stack overview, Fleet and Elastic Agent

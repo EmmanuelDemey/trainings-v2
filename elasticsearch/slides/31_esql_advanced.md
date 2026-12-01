@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 31 - ES|QL: enrich, full text and what's new in 9.5

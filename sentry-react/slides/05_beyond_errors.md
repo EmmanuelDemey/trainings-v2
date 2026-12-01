@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 05 - Beyond errors: Session Replay and User Feedback
@@ -122,9 +123,10 @@ Content-Security-Policy: connect-src 'self' https://*.ingest.sentry.io; worker-s
   project's security endpoint
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 05
+# Workshop 05 — Session Replay & User Feedback
 
-## Session Replay & User Feedback
+workshops/05_replay_feedback/

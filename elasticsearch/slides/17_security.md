@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 17 - Security
@@ -385,9 +386,10 @@ xpack.security.audit.logfile.events.ignore_filters.monitoring.users:
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 13
+# Workshop 13 — Security: users, roles and Document-Level Security
 
-## Security: users, roles and Document-Level Security
+workshops/13_security/

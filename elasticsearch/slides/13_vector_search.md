@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 13 - Vector and semantic search
@@ -299,9 +300,10 @@ POST /recipes/_search
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 8
+# Workshop 8 — Vector, hybrid and semantic search
 
-## Vector, hybrid and semantic search
+workshops/08_vector_search/

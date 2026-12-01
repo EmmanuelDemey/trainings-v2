@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 08 - How to convince
@@ -68,12 +69,13 @@ Ask the room for the objections they actually hear. Write them down, answer two 
 > Make the footprint **visible**: what is measured and shown gets improved.
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 06
+# Workshop 06 — Your Green IT roadmap
 
-## Your Green IT roadmap
+workshops/06_roadmap/
 
 `workshops/06_roadmap`
 

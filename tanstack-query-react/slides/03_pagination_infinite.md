@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 03 - Paginated and infinite queries
@@ -120,9 +121,10 @@ function LoadMoreSentinel({ onVisible }: Readonly<{ onVisible: () => void }>) {
   end" of an infinite list
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 03
+# Workshop 03 — Pagination & infinite
 
-## Pagination & infinite
+workshops/03_pagination_infinite/

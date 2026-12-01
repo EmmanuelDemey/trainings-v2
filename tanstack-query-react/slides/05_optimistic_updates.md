@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 05 - Optimistic updates and rollbacks
@@ -105,9 +106,10 @@ const statusChange = useSetIssueStatus();
   the client — chapter 07
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 05
+# Workshop 05 — Optimistic updates
 
-## Optimistic updates
+workshops/05_optimistic_updates/

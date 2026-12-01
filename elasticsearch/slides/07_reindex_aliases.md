@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 7 - Reindex, aliases and templates
@@ -336,9 +337,10 @@ POST /_index_template/_simulate_index/audit-2025.01
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 4
+# Workshop 4 — Mapping, analyzers, aliases and templates
 
-## Mapping, analyzers, aliases and templates
+workshops/04_mapping_analyzers/

@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 10 - Advanced search
@@ -526,9 +527,10 @@ PUT /_cluster/settings
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 5
+# Workshop 5 — Search: Lucene, Query DSL and geo
 
-## Search: Lucene, Query DSL and geo
+workshops/05_search/

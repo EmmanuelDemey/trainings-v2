@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 3 - Installation and REST API
@@ -180,9 +181,10 @@ curl -s -X PUT 'http://localhost:9200/test' -H 'Content-Type: application/json' 
 ```
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 1
+# Workshop 1 — Installation and first steps
 
-## Installation and first steps
+workshops/01_installation/

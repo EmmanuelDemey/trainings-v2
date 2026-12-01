@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 01 - Capturing errors
@@ -151,9 +152,10 @@ fetchIssue(id)
 - Throw `Error`s, not strings: no stack trace without an `Error`
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 01
+# Workshop 01 — First errors
 
-## First errors
+workshops/01_first_errors/

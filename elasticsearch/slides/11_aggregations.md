@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 11 - Aggregations
@@ -538,9 +539,10 @@ POST /sales/_search
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 6
+# Workshop 6 — Aggregations
 
-## Aggregations
+workshops/06_aggregations/

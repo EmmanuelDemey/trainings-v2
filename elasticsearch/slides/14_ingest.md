@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 14 - Ingest pipelines
@@ -236,9 +237,10 @@ POST /_reindex
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 9
+# Workshop 9 — Ingest pipelines
 
-## Ingest pipelines
+workshops/09_ingest/

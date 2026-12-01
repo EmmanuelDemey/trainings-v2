@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 06 - Debugging with the devtools · testing
@@ -265,9 +266,10 @@ using invalidate = jest.spyOn(queryClient, 'invalidateQueries');   // Jest ≥ 3
   `jsc.parser.explicitResourceManagement`, or TypeScript ≥ 5.2 through `ts-jest`
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 06
+# Workshop 06 — Testing
 
-## Testing
+workshops/06_testing/

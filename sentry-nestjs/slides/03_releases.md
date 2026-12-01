@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 03 - Releases and source maps
@@ -90,9 +91,10 @@ src: ../../sentry-common/slides/03_releases/ci.md
 ---
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 03
+# Workshop 03 — Readable stack traces
 
-## Readable stack traces
+workshops/03_source_maps/

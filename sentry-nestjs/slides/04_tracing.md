@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 04 - Tracing and performance
@@ -140,9 +141,10 @@ Sentry.init({
   `musl`) before turning it on in production
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 04
+# Workshop 04 — Tracing
 
-## Tracing
+workshops/04_tracing/

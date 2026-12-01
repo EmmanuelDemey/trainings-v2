@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 9 - Ingest pipelines
@@ -180,9 +181,10 @@ GET /prices/_doc/2
 - `index.final_pipeline`: runs **afterwards**, always — even when the request names another pipeline
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 7
+# Workshop 7 — Ingest pipelines
 
-## Ingest pipelines
+workshops/07_ingest/

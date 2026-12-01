@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 05 - Beyond errors: cron monitors and logs
@@ -153,9 +154,10 @@ process.once('SIGTERM', async () => {
 </style>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 05
+# Workshop 05 — Cron monitors & logs
 
-## Cron monitors & logs
+workshops/05_crons_logs/

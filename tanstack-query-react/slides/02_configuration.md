@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 02 - Query configuration
@@ -123,9 +124,10 @@ const { data: titles } = useQuery({ ...issuesQuery('open'), select: selectTitles
   be able to run
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 02
+# Workshop 02 — Query configuration
 
-## Query configuration
+workshops/02_query_configuration/

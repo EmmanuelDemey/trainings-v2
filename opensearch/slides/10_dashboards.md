@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 10 - OpenSearch Dashboards
@@ -144,9 +145,10 @@ A **vertical bar** chart “requests per day, per HTTP status”:
 - **Saved objects** → **Export**: an `.ndjson` file, to import into another cluster
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 8
+# Workshop 8 — OpenSearch Dashboards
 
-## OpenSearch Dashboards
+workshops/08_dashboards/

@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 4 - Indexing and mapping
@@ -272,9 +273,10 @@ GET /logs-2026.10.27/_mapping
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 2
+# Workshop 2 — Indexing and mapping
 
-## Indexing and mapping
+workshops/02_indexing_mapping/

@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 3 - Installation and REST API
@@ -238,9 +239,10 @@ users      yellow   1   1      50000       10mb
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 1
+# Workshop 1 — Inspecting the cluster with the `_cat` APIs
 
-## Inspecting the cluster with the `_cat` APIs
+workshops/01_cat_apis/

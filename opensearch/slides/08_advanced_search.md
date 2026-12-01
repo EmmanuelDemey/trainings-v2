@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 8 - Advanced search features
@@ -232,9 +233,10 @@ POST /alerts/_search
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 6
+# Workshop 6 — Advanced search
 
-## Advanced search
+workshops/06_advanced_search/

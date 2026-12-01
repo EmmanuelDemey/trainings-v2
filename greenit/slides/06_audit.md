@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 06 - Running an audit
@@ -100,12 +101,13 @@ The format of the report of workshop 04. Insist on "measure": a finding without 
 -->
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 04
+# Workshop 04 — Audit and fix a web page
 
-## Audit and fix a web page
+workshops/04_frugal_page/
 
 `workshops/04_frugal_page`
 

@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 15 - Transforms
@@ -290,17 +291,19 @@ POST /_transform/_preview
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 10
+# Workshop 10 — Transforms: from events to entities
 
-## Transforms: from events to entities
+workshops/10_transforms_pivot/
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 11
+# Workshop 11 — Continuous transforms and latest
 
-## Continuous transforms and latest
+workshops/11_transforms_continuous/

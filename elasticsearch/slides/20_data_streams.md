@@ -1,5 +1,6 @@
 ---
 layout: cover
+background: https://cover.sli.dev
 ---
 
 # 20 - Data streams
@@ -332,9 +333,10 @@ POST /_query?format=txt
 </v-click>
 
 ---
-layout: cover
+layout: section
+class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
 ---
 
-# Workshop 16
+# Workshop 16 — Modern data streams: LogsDB, lifecycle, failure store and TSDS
 
-## Modern data streams: LogsDB, lifecycle, failure store and TSDS
+workshops/16_data_streams/
