@@ -252,7 +252,7 @@ you demo with. iOS screen curtain (three-finger triple-tap) is a good demo.
 
 ---
 layout: section
-class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
 ---
 
 # Workshop 01 — Screen readers

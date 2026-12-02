@@ -311,7 +311,7 @@ At the end of this chapter, you will be able to:
 
 ---
 layout: section
-class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
 ---
 
 # Workshop 04 — Images, links and buttons

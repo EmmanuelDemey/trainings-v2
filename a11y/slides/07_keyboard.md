@@ -308,7 +308,7 @@ table { font-size: 0.85em; }
 
 ---
 layout: section
-class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
 ---
 
 # Workshop 07 — Keyboard and focus

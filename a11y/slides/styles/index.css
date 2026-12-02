@@ -1,0 +1,7 @@
+.slidev-layout.workshop-cover h1 {
+  color: inherit;
+}
+
+.slidev-layout.workshop-cover h1 + p {
+  opacity: 1;
+}
