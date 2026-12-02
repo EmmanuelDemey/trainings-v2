@@ -1,14 +1,15 @@
-# Accessibility workshops — Genea11y
+# Accessibility workshops — Encore
 
-For the whole training you will work on **Genea11y** (Genealogy + a11y), a small
-app that manages a family tree: a page that lists people (`index.html`) and a
-page that adds one (`create.html`). You will start with a page that looks fine
+For the whole training you will work on **Encore**, a small ticketing app for
+your concert, play and film bookings: a page that lists your tickets
+(`index.html`, "My tickets") and a page that books one (`create.html`, "Book a
+ticket"). You will start with a page that looks fine
 and fails most of its keyboard and screen reader users, and make it accessible
 one chapter at a time.
 
 Everything is **plain HTML, CSS and JavaScript**: no framework, no
 `npm install`, no build step. What you learn here applies to any framework
-afterwards; chapter 10 shows how.
+afterwards; chapter 13 shows how.
 
 ## The workshops
 
@@ -18,22 +19,29 @@ previous workshop, so you can start any workshop even if you skipped or broke
 the one before. The places to work on are marked with `TODO workshop N`
 comments.
 
-| # | Folder | Chapter |
-|---|--------|---------|
-| 1 | `01_screen_reader` | 1 - Why accessibility |
-| 2 | `02_manual_audit` | 2 - Standards and legal obligations |
-| 3 | `03_focus` | 3 - Focus, keyboard and visual design |
-| 4 | `04_semantic_html` | 4 - Semantic HTML |
-| 5 | `05_forms` | 5 - Accessible forms |
-| 6 | `06_aria_radio` | 6 - ARIA |
-| 7 | `07_modal` | 7 - Complex components |
-| 8 | `08_automated_audit` | 8 - Auditing |
-| 9 | `09_microdata` | 9 - Microdata |
+| # | Folder | Chapter | Duration |
+|---|--------|---------|----------|
+| 1 | `01_screen_reader` | 1 - Users and assistive technologies | 40 min |
+| 2 | `02_rgaa_audit` | 2 - WCAG, RGAA and the law | 40 min |
+| 3 | `03_structure` | 3 - Page structure | 30 min |
+| 4 | `04_images_links` | 4 - Images, links and buttons | 30 min |
+| 5 | `05_tables` | 5 - Data tables | 20 min |
+| 6 | `06_design` | 6 - Colours, contrast and CSS | 35 min |
+| 7 | `07_keyboard_focus` | 7 - Keyboard and focus | 30 min |
+| 8 | `08_forms` | 8 - Forms | 50 min |
+| 9 | `09_aria` | 9 - ARIA | 30 min |
+| 10 | `10_components` | 10 - Rich components | 50 min |
+| 12 | `12_automated_audit` | 12 - Testing tools | 35 min |
 
-**Workshop N goes with chapter N.** Chapters 0 (Introduction and DOM
-reminders), 10 (Frameworks) and 11 (Conclusion) have no workshop.
-Workshops 1 and 2 have no code: you install a screen reader, then audit a page
-by hand.
+**Workshop N goes with chapter N.** Chapters 0 (Introduction), 11 (Multimedia,
+motion and time limits) and 13 (SPAs, frameworks and conclusion) have no
+workshop. Workshops 1 and 2 have no code: you install a screen reader, then
+audit the app against a selection of RGAA criteria.
+
+**Each starter has bugs you can see** — or hear: it is the solution of the
+previous workshop, plus what this one fixes still broken. Its README lists
+them under *The bugs you are about to fix*. Workshop 12 is the exception: its
+regressions are not listed, you find them with the tools.
 
 ## Before the training: check your laptop
 
@@ -55,7 +63,7 @@ The pages are best served over a real `http://` origin. From inside the
 workshop folder, pick whichever you have:
 
 ```bash
-cd workshops/03_focus
+cd workshops/03_structure
 
 # Node.js (recommended)
 npx serve .
@@ -77,11 +85,11 @@ through the page with **Tab**, **Shift+Tab**, **Enter**, **Space** and the
 arrows. Then do it again with your screen reader on (workshop 1). That is how
 your users meet the page, and no tool replaces it.
 
-**From the terminal**, for workshops 3 to 9. A script drives each workshop folder
+**From the terminal**, for workshops 3 to 12. A script drives each workshop folder
 in a real Chromium, the way a keyboard or screen reader user would: it finds
 elements by their **role and accessible name**, never by a CSS class. It
-presses Tab, submits the form empty, opens the dialog, and, from workshop 8 on,
-runs **axe-core**, the engine behind Lighthouse and axe DevTools. From the
+presses Tab, submits the form empty, opens the dialog, measures contrasts, and,
+in workshop 12, runs **axe-core**, the engine behind Lighthouse and axe DevTools. From the
 training folder (the one that contains `workshops/`):
 
 ```bash

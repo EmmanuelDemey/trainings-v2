@@ -12,3 +12,6 @@ coverage/
 .env.local
 .env.*.local
 target/
+
+# Backup of the previous version of the training, during the rewrite: delete once reviewed.
+.rewrite-backup/

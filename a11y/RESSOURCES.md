@@ -21,12 +21,12 @@
 - Outil — https://support.apple.com/guide/voiceover/welcome/mac (VoiceOver, macOS)
 - Outil — https://help.gnome.org/users/orca/stable/ (Orca, Linux)
 
-## 1. Rappels
+## 0. Rappels
 
 - Lire — https://html.spec.whatwg.org/multipage/
 - Lire — https://www.w3.org/TR/using-aria/#rule1 (la première règle d'ARIA)
 
-## 2. Pourquoi l'accessibilité
+## 1. Utilisateurs et technologies d'assistance
 
 - Lire — https://webaim.org/projects/million/ (WebAIM Million, l'état du web)
 - Lire — https://webaim.org/projects/screenreadersurvey11/ (enquête sur les utilisateurs de lecteurs d'écran)
@@ -44,7 +44,7 @@
 - Lire — https://webaim.org/articles/nvda/
 - Lire — https://webaim.org/articles/voiceover/
 
-## 3. Normes et obligations légales
+## 2. WCAG, RGAA et obligations légales
 
 - Lire — https://www.w3.org/WAI/standards-guidelines/wcag/
 - Lire — https://www.w3.org/WAI/WCAG22/Understanding/conformance#levels (niveaux A, AA, AAA)
@@ -60,32 +60,48 @@
 - Lire — https://www.bbc.co.uk/accessibility/forproducts/
 - Lire — https://www.microsoft.com/en-us/accessibility
 
-### Atelier 2 — Audit manuel
+### Atelier 2 — Mini-audit RGAA
 
 - Lire — https://www.w3.org/WAI/test-evaluate/preliminary/ (premier contrôle en quelques minutes)
+- Lire — https://accessibilite.numerique.gouv.fr/methode/environnement-de-test/
+- Lire — https://accessibilite.numerique.gouv.fr/methode/echantillon/
 
-## 4. Focus et clavier
-
-- Lire — https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html
-- Lire — https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html
-- Lire — https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html
-- Lire — https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible
-- Lire — https://webaim.org/techniques/skipnav/ (liens d'évitement)
-- Pratiquer — https://axesslab.com/ (naviguer au clavier sur un site bien fait)
-
-## 5. HTML sémantique
+## 3. Structure de la page
 
 - Lire — https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav
 - Lire — https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-current
+- Lire — https://www.w3.org/WAI/tutorials/page-structure/
+
+## 4. Images, liens et boutons
+
+- Lire — https://www.w3.org/WAI/tutorials/images/
+- Lire — https://www.w3.org/WAI/tutorials/images/decision-tree/ (arbre de décision pour l'`alt`)
+- Lire — https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html
+
+## 5. Tableaux de données
+
 - Lire — https://www.w3.org/WAI/tutorials/tables/
 - Lire — https://www.w3.org/WAI/ARIA/apg/patterns/table/examples/sortable-table/
+
+## 6. Couleurs, contraste et CSS
+
+- Lire — https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html
 - Lire — https://www.w3.org/WAI/WCAG22/Understanding/reflow.html (1.4.10 Reflow, 320 px)
 - Lire — https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html (1.4.4 Resize Text, 200 %)
 - Lire — https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html (1.4.12 Text Spacing)
 - Outil — https://www.html5accessibility.com/tests/tsbookmarklet.html (bookmarklet d'espacement du texte, Steve Faulkner)
 - Lire — https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+- Outil — https://webaim.org/resources/contrastchecker/
 
-## 6. Formulaires accessibles
+## 7. Clavier et focus
+
+- Lire — https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html
+- Lire — https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html
+- Lire — https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible
+- Lire — https://webaim.org/techniques/skipnav/ (liens d'évitement)
+- Pratiquer — https://axesslab.com/ (naviguer au clavier sur un site bien fait)
+
+## 8. Formulaires
 
 - Lire — https://www.w3.org/WAI/tutorials/forms/
 - Lire — https://webaim.org/techniques/forms/
@@ -94,22 +110,29 @@
 - Lire — https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#autofill (`autocomplete`)
 - Lire — https://design-system.service.gov.uk/components/error-summary/ (le résumé d'erreurs du GOV.UK Design System)
 
-## 7. ARIA
+## 9. ARIA
 
 - Lire — https://www.w3.org/TR/wai-aria-1.2/
 - Lire — https://www.w3.org/TR/using-aria/#rule1
-- Lire — https://www.w3.org/WAI/ARIA/apg/patterns/radio/
-- Lire — https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#kbd_roving_tabindex (le *roving tabindex*)
+- Lire — https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/
+- Lire — https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#kbd_roving_tabindex (le *roving tabindex*, repris au chapitre 10)
 
-## 8. Composants complexes
+## 10. Composants riches
 
 - Lire — https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/
 - Lire — https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog
 - Lire — https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/inert
 - Regarder — https://www.youtube.com/watch?v=JS68faEUduk (A11ycasts — Dialog)
 - Lire — https://inclusive-components.design/
+- Lire — https://www.w3.org/WAI/ARIA/apg/patterns/tabs/
 
-## 9. Audit
+## 11. Multimédia, mouvement et limites de temps
+
+- Lire — https://www.w3.org/WAI/media/av/
+- Lire — https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API
+- Lire — https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html
+
+## 12. Outils de test
 
 - Lire — https://dequeuniversity.com/rules/axe/ (le détail de chaque règle axe)
 - Lire — https://playwright.dev/docs/accessibility-testing
@@ -121,7 +144,7 @@
 - Outil — https://ffoodd.github.io/a11y.css (une feuille de style qui révèle les problèmes)
 - Regarder — https://www.youtube.com/watch?v=Th-nv-SCj4Q&list=PLNYkxOF6rcIDKuCU73tmdRN_-mI3tKFPD&index=14 (déboguer l'accessibilité avec Chrome DevTools)
 
-## 10. Frameworks et bibliothèques
+## 13. SPA, frameworks et conclusion
 
 - Lire — https://react-spectrum.adobe.com/react-aria/
 - Lire — https://www.radix-ui.com/
@@ -133,14 +156,6 @@
 - Lire — https://carbondesignsystem.com/guidelines/accessibility/overview
 - Lire — https://atlassian.design/foundations/accessibility
 - Lire — https://a11y-style-guide.com/
-
-## 11. Microdonnées
-
-- Lire — https://html.spec.whatwg.org/multipage/microdata.html
-- Lire — https://developer.mozilla.org/en-US/docs/Web/HTML/Microdata
-- Lire — https://schema.org
-- Outil — https://validator.schema.org/
-- Outil — https://search.google.com/test/rich-results
 
 ## Aller plus loin
 

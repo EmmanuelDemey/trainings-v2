@@ -30,16 +30,23 @@ site, the PDFs and the ZIPs. There is no list to maintain anywhere else.
 
 ## The workshops
 
-The learners build **Genea11y**, a small family-tree app in plain HTML, CSS and
+The learners build **Encore**, a small ticketing app in plain HTML, CSS and
 JavaScript — no build step, no dependency. Each workshop folder is
 **autonomous**: it holds the whole app as it stands at the end of the previous
 workshop, with `TODO workshop N` comments where to work. A late learner starts
 from any folder.
 
-Workshops 1 (a screen reader) and 2 (a manual audit) have no code: their
-`solutions/` folder holds the expected outcome. Workshop 8's starter carries a
-few defects on purpose, for the learners to find with Lighthouse and axe —
-diff `workshops/08_automated_audit/` against its solution to see which.
+Workshops 1 (a screen reader) and 2 (a mini RGAA audit) have no code: their
+`solutions/` folder holds the expected outcome. Workshop 12's starter carries a
+few regressions on purpose, for the learners to find with axe, Lighthouse and
+the keyboard — diff `workshops/12_automated_audit/` against its solution to see
+which.
+
+The app of every starter and solution is **generated** by one script, so that
+each starter is exactly the previous solution plus its own bugs:
+[`scripts/generate-app.mjs`](scripts/generate-app.mjs). Change the app there,
+then run `node scripts/generate-app.mjs .` and `pnpm run verify` (the READMEs
+are written by hand).
 
 ## Check the workshops
 

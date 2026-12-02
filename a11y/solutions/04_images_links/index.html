@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My tickets - Encore</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"><img src="logo.svg" width="32" height="32" alt="Encore - home" /></a>
+      <nav class="site-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="create.html">Book a ticket</a></li>
+          <li><a href="index.html" aria-current="page">My tickets</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1>My tickets</h1>
+
+      <p class="banner">
+        New: add your tickets to your phone wallet.
+        <a href="https://en.wikipedia.org/wiki/Mobile_ticketing">Read more about mobile tickets</a>
+      </p>
+
+      <a class="button" href="create.html">Book a ticket</a>
+
+      <section class="panel" id="panel-bookings" aria-labelledby="bookings-heading">
+        <h2 id="bookings-heading">Bookings</h2>
+
+        <div class="toolbar">
+          <input type="text" id="search" placeholder="Search by event…" tabindex="3" />
+          <button type="button" id="filters-toggle">Filters</button>
+        </div>
+
+        <div class="filters" id="filters" hidden>
+          <fieldset>
+            <legend>Status</legend>
+            <input type="checkbox" id="filter-confirmed" checked />
+            <label for="filter-confirmed">Confirmed</label>
+            <input type="checkbox" id="filter-waiting" checked />
+            <label for="filter-waiting">Waiting list</label>
+          </fieldset>
+        </div>
+
+        <p class="results-count" id="results-count"></p>
+
+        <div class="bookings-grid">
+          <div class="row header-row">
+            <div>Event</div>
+            <div>Date</div>
+            <div>Status</div>
+            <div>Actions</div>
+          </div>
+          <div id="bookings">
+            <!-- Rows rendered by script.js -->
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-stats" aria-labelledby="stats-heading">
+        <h2 id="stats-heading">Statistics</h2>
+        <table class="stats">
+          <tbody>
+            <tr class="stats-head">
+              <td>Month</td>
+              <td>Confirmed</td>
+              <td>Waiting list</td>
+            </tr>
+          </tbody>
+          <tbody id="stats"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>Encore - Digital Accessibility training</p>
+    </footer>
+
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal" id="details">
+      <button type="button" class="modal-close" id="details-close">Close</button>
+      <h2 id="details-title">Details</h2>
+      <dl id="details-content"></dl>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

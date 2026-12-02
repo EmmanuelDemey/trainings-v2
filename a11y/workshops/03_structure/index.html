@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<!-- TODO workshop 3: the language of the page, and a title that says which page this is -->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Encore</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- TODO workshop 3: this is the banner of the page -->
+    <div class="site-header">
+      <a class="brand" href="index.html"><img src="logo.svg" width="32" height="32" /></a>
+      <!-- TODO workshop 3: a navigation landmark, named, with a list, and the current page marked -->
+      <div class="site-nav">
+        <a href="create.html">Book a ticket</a>
+        <a href="index.html" class="active">My tickets</a>
+      </div>
+    </div>
+
+    <div class="content" id="main">
+      <!-- TODO workshop 3: the heading of the page -->
+      <div class="page-title">My tickets</div>
+
+      <p class="banner">
+        New: add your tickets to your phone wallet.
+        <a href="https://en.wikipedia.org/wiki/Mobile_ticketing">Read more</a>
+      </p>
+
+      <div class="button" onclick="location.href = 'create.html'">Book a ticket</div>
+
+      <div class="panel" id="panel-bookings">
+        <div class="section-title" id="bookings-heading">Bookings</div>
+
+        <div class="toolbar">
+          <input type="text" id="search" placeholder="Search by event…" tabindex="3" />
+          <button type="button" id="filters-toggle">Filters</button>
+        </div>
+
+        <div class="filters" id="filters" hidden>
+          <fieldset>
+            <legend>Status</legend>
+            <input type="checkbox" id="filter-confirmed" checked />
+            <label for="filter-confirmed">Confirmed</label>
+            <input type="checkbox" id="filter-waiting" checked />
+            <label for="filter-waiting">Waiting list</label>
+          </fieldset>
+        </div>
+
+        <p class="results-count" id="results-count"></p>
+
+        <div class="bookings-grid">
+          <div class="row header-row">
+            <div>Event</div>
+            <div>Date</div>
+            <div>Status</div>
+            <div>Actions</div>
+          </div>
+          <div id="bookings">
+            <!-- Rows rendered by script.js -->
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="panel-stats">
+        <!-- TODO workshop 3: a heading of the right level -->
+        <h4>Statistics</h4>
+        <table class="stats">
+          <tbody>
+            <tr class="stats-head">
+              <td>Month</td>
+              <td>Confirmed</td>
+              <td>Waiting list</td>
+            </tr>
+          </tbody>
+          <tbody id="stats"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TODO workshop 3: the content information of the page -->
+    <div class="footer">
+      <p>Encore - Digital Accessibility training</p>
+    </div>
+
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal" id="details">
+      <div class="modal-close" id="details-close">Close</div>
+      <div class="section-title" id="details-title">Details</div>
+      <dl id="details-content"></dl>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

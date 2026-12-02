@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book a ticket - Encore</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <!-- TODO workshop 4: the logo is the only content of this link: what is its name? -->
+      <a class="brand" href="index.html"><img src="logo.svg" width="32" height="32" /></a>
+      <nav class="site-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="create.html" aria-current="page">Book a ticket</a></li>
+          <li><a href="index.html">My tickets</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1>Book a ticket</h1>
+
+      <p class="status-message" id="form-status"></p>
+
+      <form id="create-form">
+        <div class="group">
+          <div class="group-title">Event</div>
+          <select id="event" name="event">
+            <option>Jazz on the Docks - 12 February</option>
+            <option>The Little Prince - 5 March</option>
+            <option>Indie Film Night - 19 March</option>
+            <option>Electro Festival - 2 April</option>
+            <option>Symphony No. 9 - 23 April</option>
+          </select>
+          <span class="hint">Number of tickets</span>
+          <input type="text" id="tickets" name="tickets" value="1" />
+        </div>
+
+        <div class="group">
+          <div class="group-title">Ticket type</div>
+          <input type="radio" id="type-standard" name="type" value="standard" checked /> Standard
+          <input type="radio" id="type-reduced" name="type" value="reduced" /> Reduced (students, job seekers)
+        </div>
+
+        <div class="group">
+          <div class="group-title">Your details</div>
+          <input type="text" id="last-name" name="lastName" placeholder="Last name *" />
+          <input type="text" id="first-name" name="firstName" placeholder="First name *" />
+          <span class="hint">We send your tickets to this address. Leave it empty to collect them at the box office.</span>
+          <input type="text" id="email" name="email" placeholder="Email" />
+        </div>
+
+        <button type="submit">Book</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>Encore - Digital Accessibility training</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

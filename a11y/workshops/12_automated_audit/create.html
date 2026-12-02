@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book a ticket - Encore</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <a class="brand" href="index.html"><img src="logo.svg" width="32" height="32" alt="Encore - home" /></a>
+      <nav class="site-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">My tickets</a></li>
+          <li><a href="create.html" aria-current="page">Book a ticket</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <h1>Book a ticket</h1>
+
+      <p class="status-message" id="form-status" role="status"></p>
+
+      <form id="create-form" novalidate>
+        <p>Fields marked with <span aria-hidden="true">*</span> are required.</p>
+
+        <fieldset>
+          <legend>Event</legend>
+
+          <label for="event">Event</label>
+          <select id="event" name="event">
+            <option>Jazz on the Docks - 12 February</option>
+            <option>The Little Prince - 5 March</option>
+            <option>Indie Film Night - 19 March</option>
+            <option>Electro Festival - 2 April</option>
+            <option>Symphony No. 9 - 23 April</option>
+          </select>
+
+          <label for="tickets">Number of tickets</label>
+          <input type="number" id="tickets" name="tickets" min="1" max="6" value="1" />
+        </fieldset>
+
+        <fieldset>
+          <legend>Ticket type</legend>
+          <div class="radio">
+            <input type="radio" id="type-standard" name="type" value="standard" checked />
+            <label for="type-standard">Standard</label>
+          </div>
+          <div class="radio">
+            <input type="radio" id="type-reduced" name="type" value="reduced" />
+            <label for="type-reduced">Reduced (students, job seekers)</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your details</legend>
+
+          <label for="last-name">Last name <span aria-hidden="true">*</span></label>
+          <input type="text" id="last-name" name="lastName" required autocomplete="family-name" />
+
+          <label for="first-name">First name <span aria-hidden="true">*</span></label>
+          <input type="text" id="first-name" name="firstName" required autocomplete="given-name" />
+
+          <label for="email">Email <span class="sr-only">(optional)</span></label>
+          <p class="hint" id="email-hint">We send your tickets to this address. Leave it empty to collect them at the box office.</p>
+          <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-hint" />
+        </fieldset>
+
+        <button type="submit">Book</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>Encore - Digital Accessibility training</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
