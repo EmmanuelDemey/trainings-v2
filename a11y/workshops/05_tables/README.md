@@ -97,6 +97,7 @@ with its row: *"The Little Prince, 2027-03-05"*. Moving right, with its column:
 2. The `<tr class="stats-head">` of `<td>`s moves to a `<thead>`, with
    `<th scope="col">`: *Month*, *Confirmed*, *Waiting list*.
 3. In `renderStats()`, the month is the row header: `el('th', { scope: 'row' }, MONTHS.format(…))`.
+4. Wrap the table in a `<div class="table-scroll">`, like the bookings table.
 
 **Check it**: move to a count: *"March 2027, Waiting list, 1"*.
 

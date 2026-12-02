@@ -199,17 +199,19 @@ function indexHtml(st) {
   out += `        ${has(3) ? '<h2 id="stats-heading">Statistics</h2>' : '<h4>Statistics</h4>'}\n`;
   out += T(5, '        ', 'a caption, and header cells for the columns and for the rows');
   if (has(5)) {
-    out += `        <table class="stats">
-          <caption>Bookings by month</caption>
-          <thead>
-            <tr>
-              <th scope="col">Month</th>
-              <th scope="col">Confirmed</th>
-              <th scope="col">Waiting list</th>
-            </tr>
-          </thead>
-          <tbody id="stats"></tbody>
-        </table>\n`;
+    out += `        <div class="table-scroll">
+          <table class="stats">
+            <caption>Bookings by month</caption>
+            <thead>
+              <tr>
+                <th scope="col">Month</th>
+                <th scope="col">Confirmed</th>
+                <th scope="col">Waiting list</th>
+              </tr>
+            </thead>
+            <tbody id="stats"></tbody>
+          </table>
+        </div>\n`;
   } else {
     out += `        <table class="stats">
           <tbody>
