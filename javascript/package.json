@@ -14,7 +14,7 @@
     "verify": "node scripts/verify.mjs"
   },
   "devDependencies": {
-    "@astrojs/starlight": "^0.43.1",
+    "@astrojs/starlight": "^0.43.2",
     "@emmanueldemey/training-kit": "^0.3.0",
     "@slidev/cli": "53.1.0",
     "@slidev/theme-default": "^0.25.0",
