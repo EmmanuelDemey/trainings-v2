@@ -10,7 +10,7 @@ export default defineConfig({
     include: ['tests/**/*.spec.tsx'],
     // The type-level specs: checked by the compiler, never run.
     typecheck: {
-      include: ['tests/**/*.test-d.tsx'],
+      include: ['tests/**/types.spec.tsx'],
       tsconfig: './tsconfig.test.json',
     },
   },

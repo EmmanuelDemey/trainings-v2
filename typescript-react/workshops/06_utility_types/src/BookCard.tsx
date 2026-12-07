@@ -2,6 +2,9 @@
 //
 // TODO 6: type the props with the right DTO, and render the title and the author.
 
-export function BookCard(props: any) {
+import type { BookCardProps } from "./dto";
+
+export function BookCard(props: BookCardProps) {
+
   return <article />;
 }

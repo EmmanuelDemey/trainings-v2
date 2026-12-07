@@ -113,8 +113,8 @@ importers:
         specifier: ^0.43.1
         version: 0.43.2(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(typescript@6.0.3)
       '@emmanueldemey/training-kit':
-        specifier: ^0.3.0
-        version: 0.3.0(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(typescript@6.0.3))(@nuxt/kit@3.21.11(magicast@0.5.5))(@oxc-project/types@0.160.0)(@slidev/cli@53.1.0(@nuxt/kit@3.21.11(magicast@0.5.5))(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@26.6.11)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@14.3.3)(oxc-parser@0.153.0)(playwright-chromium@1.65.1)(postcss@8.5.34)(rolldown@1.3.4)(srvx@1.0.8))(@vue/compiler-sfc@3.5.46)(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(bare-buffer@3.7.3)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(rolldown@1.3.4)(srvx@1.0.8)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: ^0.3.1
+        version: 0.3.1(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(typescript@6.0.3))(@nuxt/kit@3.21.11(magicast@0.5.5))(@oxc-project/types@0.160.0)(@slidev/cli@53.1.0(@nuxt/kit@3.21.11(magicast@0.5.5))(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@26.6.11)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@14.3.3)(oxc-parser@0.153.0)(playwright-chromium@1.65.1)(postcss@8.5.34)(rolldown@1.3.4)(srvx@1.0.8))(@vue/compiler-sfc@3.5.46)(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(bare-buffer@3.7.3)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(rolldown@1.3.4)(srvx@1.0.8)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@slidev/cli':
         specifier: 53.1.0
         version: 53.1.0(@nuxt/kit@3.21.11(magicast@0.5.5))(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@26.6.11)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@14.3.3)(oxc-parser@0.153.0)(playwright-chromium@1.65.1)(postcss@8.5.34)(rolldown@1.3.4)(srvx@1.0.8)
@@ -569,8 +569,8 @@ packages:
   '@drauu/core@1.0.0':
     resolution: {integrity: sha512-r1fPyuKaGuNHc8vxRFUT8LxqWjJ3nx+U+zsHcEOurmJoB7uN+zpFw5kTLInfdfvQZ+qF/ebQjw1AwbGcc1XKsQ==}
 
-  '@emmanueldemey/training-kit@0.3.0':
-    resolution: {integrity: sha512-GXVzxpmM/SjhDquUbLjzeiSEWHGGolDmtc9zepuC8XB+ik/AO69mhaie/7tppRdl3bavsgLQjj86pit6q0jSTg==}
+  '@emmanueldemey/training-kit@0.3.1':
+    resolution: {integrity: sha512-EmJMml8s4URZqNM5R9xSEcrctAy02yQjFTtfnoFntyWetpGJM92q3wr9sHOsSiRUkW5OCpi4nbli6t1s63mv9w==}
     engines: {node: '>=22.12'}
     hasBin: true
     peerDependencies:
@@ -2999,10 +2999,6 @@ packages:
     resolution: {integrity: sha512-Eeo8Ys1doU1z+x8AZsPpQu+p/QcZBI5PeOo7QGQdy2x2m0MU/hYagBbGOmXwr5KVbEfVuWv9LpnQWeehogurjg==}
     hasBin: true
 
-  katex@0.18.10:
-    resolution: {integrity: sha512-/B6p9eY9DX7aHBfpkHdpirDTZ5QH9xTwL9y837PWuzuv41O5jFdqNQwVQEQsimY0/iVNkwBY4+4hMfhQ7d4Dbw==}
-    hasBin: true
-
   katex@0.18.11:
     resolution: {integrity: sha512-yvyz/2VMKqoho/35Hat5w37wIEdWJ5ElVMidTAlWrxr5uW4aBGsEpveTmKh18/zw08v/7lGswCPon4OhqmqrTA==}
     deprecated: Accidentally published with breaking changes. Use 0.19.0 instead.
@@ -4828,7 +4824,7 @@ snapshots:
 
   '@drauu/core@1.0.0': {}
 
-  '@emmanueldemey/training-kit@0.3.0(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(typescript@6.0.3))(@nuxt/kit@3.21.11(magicast@0.5.5))(@oxc-project/types@0.160.0)(@slidev/cli@53.1.0(@nuxt/kit@3.21.11(magicast@0.5.5))(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@26.6.11)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@14.3.3)(oxc-parser@0.153.0)(playwright-chromium@1.65.1)(postcss@8.5.34)(rolldown@1.3.4)(srvx@1.0.8))(@vue/compiler-sfc@3.5.46)(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(bare-buffer@3.7.3)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(rolldown@1.3.4)(srvx@1.0.8)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@emmanueldemey/training-kit@0.3.1(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(typescript@6.0.3))(@nuxt/kit@3.21.11(magicast@0.5.5))(@oxc-project/types@0.160.0)(@slidev/cli@53.1.0(@nuxt/kit@3.21.11(magicast@0.5.5))(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@26.6.11)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@14.3.3)(oxc-parser@0.153.0)(playwright-chromium@1.65.1)(postcss@8.5.34)(rolldown@1.3.4)(srvx@1.0.8))(@vue/compiler-sfc@3.5.46)(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(bare-buffer@3.7.3)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(rolldown@1.3.4)(srvx@1.0.8)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@astrojs/starlight': 0.43.2(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(typescript@6.0.3)
       '@slidev/cli': 53.1.0(@nuxt/kit@3.21.11(magicast@0.5.5))(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@26.6.11)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@14.3.3)(oxc-parser@0.153.0)(playwright-chromium@1.65.1)(postcss@8.5.34)(rolldown@1.3.4)(srvx@1.0.8)
@@ -5827,7 +5823,7 @@ snapshots:
       '@shikijs/markdown-it': 4.6.0
       '@vitejs/plugin-vue': 6.0.11(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))
       '@vitejs/plugin-vue-jsx': 5.1.6(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))
-      katex: 0.18.10
+      katex: 0.18.11
       mermaid: 11.17.2
       monaco-editor: 0.56.0
       shiki: 4.6.0
@@ -7724,10 +7720,6 @@ snapshots:
   katex@0.16.47:
     dependencies:
       commander: 8.3.0
-
-  katex@0.18.10:
-    dependencies:
-      commander: 15.1.0
 
   katex@0.18.11:
     dependencies:

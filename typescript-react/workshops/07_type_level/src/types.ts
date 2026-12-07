@@ -8,13 +8,24 @@ import type { JSXElementConstructor } from 'react';
 // TODO 1: mapped types
 
 /** Every property readonly, at every depth — arrays included. Handy for props and state. */
-export type DeepReadonly<T> = T;
+export type DeepReadonly<T> = T extends (...args: never[]) => unknown
+  ? T
+  : T extends object
+    ? { readonly [K in keyof T]: DeepReadonly<T[K]> }
+  : T;
+
+type UserReadOnly = DeepReadonly<{ firstNane: string, readonly age: number, address: { city: 'Edinburgh'}  }>
 
 /** The opposite of Readonly: every property writable again. */
-export type Mutable<T> = T;
+export type Mutable<T> = { -readonly [K in keyof T]: T[K] };
+type MutuableUser = Mutable<{firstNane: string, readonly age: number}>
 
 /** Only the props listed are optional; the others are kept as they are. */
-export type PartialBy<T, K extends keyof T> = T;
+export type PartialBy<T, K extends keyof T> = Omit<T, K> & Partial<Pick<T, K>>;
+
+//{firstNane: string, readonly age: number}
+// PartialBy<{firstNane?: string, readonly age: number}, 'age'> =>  {firstNane?: string, readonly age?: number}
+type PartialByUser = PartialBy<{firstNane?: string, readonly age: number}, 'age'>
 
 // TODO 2: key remapping
 

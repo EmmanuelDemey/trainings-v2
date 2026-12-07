@@ -113,8 +113,8 @@ importers:
         specifier: ^0.43.1
         version: 0.43.1(astro@7.4.13(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(typescript@6.0.3)
       '@emmanueldemey/training-kit':
-        specifier: ^0.3.0
-        version: 0.3.0(1e4c09b793e0814334c269c5bce7204a)
+        specifier: ^0.3.1
+        version: 0.3.1(1e4c09b793e0814334c269c5bce7204a)
       '@slidev/cli':
         specifier: 53.1.0
         version: 53.1.0(@nuxt/kit@3.21.11(magicast@0.5.5))(@oxc-project/types@0.155.0)(@types/markdown-it@14.2.0)(@types/node@24.19.2)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.16(srvx@1.0.7))(srvx@1.0.7)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.44)(cac@7.1.0)(crossws@0.4.16(srvx@1.0.7))(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it-async@2.2.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(playwright-chromium@1.64.1)(postcss@8.5.32)(rolldown@1.2.15)(rollup@4.65.1)(srvx@1.0.7)
@@ -649,8 +649,8 @@ packages:
   '@drauu/core@1.0.0':
     resolution: {integrity: sha512-r1fPyuKaGuNHc8vxRFUT8LxqWjJ3nx+U+zsHcEOurmJoB7uN+zpFw5kTLInfdfvQZ+qF/ebQjw1AwbGcc1XKsQ==}
 
-  '@emmanueldemey/training-kit@0.3.0':
-    resolution: {integrity: sha512-GXVzxpmM/SjhDquUbLjzeiSEWHGGolDmtc9zepuC8XB+ik/AO69mhaie/7tppRdl3bavsgLQjj86pit6q0jSTg==}
+  '@emmanueldemey/training-kit@0.3.1':
+    resolution: {integrity: sha512-EmJMml8s4URZqNM5R9xSEcrctAy02yQjFTtfnoFntyWetpGJM92q3wr9sHOsSiRUkW5OCpi4nbli6t1s63mv9w==}
     engines: {node: '>=22.12'}
     hasBin: true
     peerDependencies:
@@ -5532,7 +5532,7 @@ snapshots:
 
   '@drauu/core@1.0.0': {}
 
-  '@emmanueldemey/training-kit@0.3.0(1e4c09b793e0814334c269c5bce7204a)':
+  '@emmanueldemey/training-kit@0.3.1(1e4c09b793e0814334c269c5bce7204a)':
     dependencies:
       '@astrojs/starlight': 0.43.1(astro@7.4.13(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(typescript@6.0.3)
       '@slidev/cli': 53.1.0(@nuxt/kit@3.21.11(magicast@0.5.5))(@oxc-project/types@0.155.0)(@types/markdown-it@14.2.0)(@types/node@24.19.2)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.16(srvx@1.0.7))(srvx@1.0.7)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.44)(cac@7.1.0)(crossws@0.4.16(srvx@1.0.7))(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it-async@2.2.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(playwright-chromium@1.64.1)(postcss@8.5.32)(rolldown@1.2.15)(rollup@4.65.1)(srvx@1.0.7)

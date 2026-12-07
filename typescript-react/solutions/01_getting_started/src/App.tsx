@@ -1,5 +1,5 @@
 // The todo list: a form to add a todo, the list, and the last todo added.
-import { useState } from 'react';
+import { useState, type KeyboardEvent } from 'react';
 import { Summary } from './Summary.tsx';
 import { TodoItem } from './TodoItem.tsx';
 import { createTodo, toggle } from './todo.ts';
@@ -15,6 +15,12 @@ export function App() {
 
   const handleToggle = (id: number) => setTodos(todos.map((todo) => (todo.id === id ? toggle(todo) : todo)));
 
+  const toggleTodo = (event: KeyboardEvent) => {
+    if (event.code === 'Enter') {
+
+    }
+  }
+
   return (
     <main>
       <h1>Todos</h1>
@@ -25,6 +31,7 @@ export function App() {
           setTitle('');
         }}
       >
+        <input type="number" onKeyDown={toggleTodo}/>
         <input aria-label="New todo" value={title} onChange={(event) => setTitle(event.target.value)} />
         <button>Add</button>
       </form>

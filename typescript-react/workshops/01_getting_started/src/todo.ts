@@ -11,11 +11,17 @@ export interface Todo {
 }
 
 /** TODO 2: a new todo — not done, its title trimmed. An empty title is an error. */
-export function createTodo(id, title) {
-  return { id, title, done: true };
+export function createTodo(id: number, title: string): Todo {
+  const trimmed = title.trim();
+
+  if (trimmed === "") {
+   throw "A todo needs a title"
+  }
+
+  return { id, title: trimmed, done: false };
 }
 
 /** TODO 3: the same todo, flipped. The one passed in is left untouched — React compares by reference. */
-export function toggle(todo) {
-  return todo;
+export function toggle(todo: Todo) {
+  return {...todo, done: !todo.done};
 }

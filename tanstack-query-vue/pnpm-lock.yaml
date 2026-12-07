@@ -113,8 +113,8 @@ importers:
         specifier: ^0.43.1
         version: 0.43.1(astro@7.4.13(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(typescript@5.9.3)
       '@emmanueldemey/training-kit':
-        specifier: ^0.3.0
-        version: 0.3.0(@astrojs/starlight@0.43.1(astro@7.4.13(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(typescript@5.9.3))(@nuxt/kit@3.21.11(magicast@0.5.5))(@slidev/cli@52.14.2(@nuxt/kit@3.21.11(magicast@0.5.5))(@types/markdown-it@14.2.0)(@types/node@24.19.1)(@vue/compiler-sfc@3.5.43)(cac@7.0.0)(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it-async@2.2.0)(markdown-it@14.3.2)(playwright-chromium@1.63.0)(postcss@8.5.32)(rolldown@1.2.12)(rollup@4.64.1)(srvx@1.0.5)(terser@5.51.2))(@stackblitz/sdk@1.11.1)(@vue/compiler-sfc@3.5.43)(astro@7.4.13(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.28.2)(markdown-it-async@2.2.0)(rolldown@1.2.12)(rollup@4.64.1)(srvx@1.0.5)(typescript@5.9.3)(vite@8.3.8(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^0.3.1
+        version: 0.3.1(@astrojs/starlight@0.43.1(astro@7.4.13(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(typescript@5.9.3))(@nuxt/kit@3.21.11(magicast@0.5.5))(@slidev/cli@52.14.2(@nuxt/kit@3.21.11(magicast@0.5.5))(@types/markdown-it@14.2.0)(@types/node@24.19.1)(@vue/compiler-sfc@3.5.43)(cac@7.0.0)(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it-async@2.2.0)(markdown-it@14.3.2)(playwright-chromium@1.63.0)(postcss@8.5.32)(rolldown@1.2.12)(rollup@4.64.1)(srvx@1.0.5)(terser@5.51.2))(@stackblitz/sdk@1.11.1)(@vue/compiler-sfc@3.5.43)(astro@7.4.13(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.28.2)(markdown-it-async@2.2.0)(rolldown@1.2.12)(rollup@4.64.1)(srvx@1.0.5)(typescript@5.9.3)(vite@8.3.8(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@slidev/cli':
         specifier: 52.14.2
         version: 52.14.2(@nuxt/kit@3.21.11(magicast@0.5.5))(@types/markdown-it@14.2.0)(@types/node@24.19.1)(@vue/compiler-sfc@3.5.43)(cac@7.0.0)(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it-async@2.2.0)(markdown-it@14.3.2)(playwright-chromium@1.63.0)(postcss@8.5.32)(rolldown@1.2.12)(rollup@4.64.1)(srvx@1.0.5)(terser@5.51.2)
@@ -650,8 +650,8 @@ packages:
   '@drauu/core@1.0.0':
     resolution: {integrity: sha512-r1fPyuKaGuNHc8vxRFUT8LxqWjJ3nx+U+zsHcEOurmJoB7uN+zpFw5kTLInfdfvQZ+qF/ebQjw1AwbGcc1XKsQ==}
 
-  '@emmanueldemey/training-kit@0.3.0':
-    resolution: {integrity: sha512-GXVzxpmM/SjhDquUbLjzeiSEWHGGolDmtc9zepuC8XB+ik/AO69mhaie/7tppRdl3bavsgLQjj86pit6q0jSTg==}
+  '@emmanueldemey/training-kit@0.3.1':
+    resolution: {integrity: sha512-EmJMml8s4URZqNM5R9xSEcrctAy02yQjFTtfnoFntyWetpGJM92q3wr9sHOsSiRUkW5OCpi4nbli6t1s63mv9w==}
     engines: {node: '>=22.12'}
     hasBin: true
     peerDependencies:
@@ -5617,7 +5617,7 @@ snapshots:
 
   '@drauu/core@1.0.0': {}
 
-  '@emmanueldemey/training-kit@0.3.0(@astrojs/starlight@0.43.1(astro@7.4.13(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(typescript@5.9.3))(@nuxt/kit@3.21.11(magicast@0.5.5))(@slidev/cli@52.14.2(@nuxt/kit@3.21.11(magicast@0.5.5))(@types/markdown-it@14.2.0)(@types/node@24.19.1)(@vue/compiler-sfc@3.5.43)(cac@7.0.0)(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it-async@2.2.0)(markdown-it@14.3.2)(playwright-chromium@1.63.0)(postcss@8.5.32)(rolldown@1.2.12)(rollup@4.64.1)(srvx@1.0.5)(terser@5.51.2))(@stackblitz/sdk@1.11.1)(@vue/compiler-sfc@3.5.43)(astro@7.4.13(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.28.2)(markdown-it-async@2.2.0)(rolldown@1.2.12)(rollup@4.64.1)(srvx@1.0.5)(typescript@5.9.3)(vite@8.3.8(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
+  '@emmanueldemey/training-kit@0.3.1(@astrojs/starlight@0.43.1(astro@7.4.13(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(typescript@5.9.3))(@nuxt/kit@3.21.11(magicast@0.5.5))(@slidev/cli@52.14.2(@nuxt/kit@3.21.11(magicast@0.5.5))(@types/markdown-it@14.2.0)(@types/node@24.19.1)(@vue/compiler-sfc@3.5.43)(cac@7.0.0)(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it-async@2.2.0)(markdown-it@14.3.2)(playwright-chromium@1.63.0)(postcss@8.5.32)(rolldown@1.2.12)(rollup@4.64.1)(srvx@1.0.5)(terser@5.51.2))(@stackblitz/sdk@1.11.1)(@vue/compiler-sfc@3.5.43)(astro@7.4.13(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.28.2)(markdown-it-async@2.2.0)(rolldown@1.2.12)(rollup@4.64.1)(srvx@1.0.5)(typescript@5.9.3)(vite@8.3.8(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
       '@astrojs/starlight': 0.43.1(astro@7.4.13(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(typescript@5.9.3)
       '@slidev/cli': 52.14.2(@nuxt/kit@3.21.11(magicast@0.5.5))(@types/markdown-it@14.2.0)(@types/node@24.19.1)(@vue/compiler-sfc@3.5.43)(cac@7.0.0)(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it-async@2.2.0)(markdown-it@14.3.2)(playwright-chromium@1.63.0)(postcss@8.5.32)(rolldown@1.2.12)(rollup@4.64.1)(srvx@1.0.5)(terser@5.51.2)
@@ -6924,7 +6924,7 @@ snapshots:
       katex: 0.18.11
       mermaid: 11.17.2
       monaco-editor: 0.56.0
-      shiki: 4.5.0
+      shiki: 4.6.0
       unocss: 66.10.5(cac@7.0.0)(rolldown@1.2.12)(rollup@4.64.1)(srvx@1.0.5)(vite@8.3.8(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       unplugin-icons: 24.0.0(@vue/compiler-sfc@3.5.43)(esbuild@0.28.2)(rolldown@1.2.12)(rollup@4.64.1)(vite@8.3.8(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       unplugin-vue-markdown: 32.1.1(esbuild@0.28.2)(rolldown@1.2.12)(rollup@4.64.1)(vite@8.3.8(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))

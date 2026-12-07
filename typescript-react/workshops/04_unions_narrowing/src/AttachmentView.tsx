@@ -1,5 +1,5 @@
 // One attachment of a post, as the reader sees it.
-import type { Attachment } from './attachments.ts';
+import { assertNever, type Attachment } from './attachments.ts';
 
 /**
  * TODO 2: a `switch` on `attachment.kind`, ending on `assertNever` —
@@ -8,5 +8,25 @@ import type { Attachment } from './attachments.ts';
  *   <audio src controls />
  */
 export function AttachmentView({ attachment }: { attachment: Attachment }) {
-  return null;
+  switch (attachment.kind) {
+    case 'image':
+      return <img src={attachment.url} alt={attachment.altText} width={attachment.width} height={attachment.height} />;
+    case 'gif':
+      return <img src={attachment.url} alt={attachment.altText} width={attachment.width} height={attachment.height} />;
+
+    case 'video':
+      return (
+        <video
+          src={attachment.url}
+          poster={attachment.thumbnailUrl}
+          autoPlay={attachment.autoplay}
+          muted={attachment.autoplay}
+          controls
+        />
+      );
+    case 'audio':
+      return <audio src={attachment.url} controls />;
+    default:
+      return assertNever(attachment);
+  }
 }

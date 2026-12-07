@@ -3,13 +3,13 @@
 import type { ReactNode } from 'react';
 
 /** TODO 2: only keys the rows have, and `renderCell` receives `T[K]`. */
-export interface DataTableProps {
-  rows: any[];
-  columns: string[];
-  getRowKey: (row: any) => string;
-  renderCell?: (value: any, column: string) => ReactNode;
+export interface DataTableProps<T, K extends keyof T> {
+  rows: T[];
+  columns: K[];
+  getRowKey: (row: T) => string;
+  renderCell?: (value: T[K], column: K) => ReactNode;
 }
 
-export function DataTable({ rows, columns, getRowKey, renderCell }: DataTableProps) {
+export function DataTable<A, B extends keyof A>({ rows, columns, getRowKey, renderCell }: DataTableProps<A, B>) {
   return <table />;
 }

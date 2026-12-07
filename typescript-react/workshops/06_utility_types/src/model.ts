@@ -11,6 +11,7 @@ export interface Book {
   publishedAt: Date;
   summary?: string;
   tags: string[];
+  isbn: string;
 }
 
 export const defaultSettings = {

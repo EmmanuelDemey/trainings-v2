@@ -1,0 +1,15 @@
+services:
+  sonarqube:
+    image: sonarqube:26.11.0.134175-community
+    ports:
+      - "9000:9000"
+    environment:
+      SONAR_ES_BOOTSTRAP_CHECKS_DISABLE: "true"
+    volumes:
+      - sonarqube_data:/opt/sonarqube/data
+      - sonarqube_logs:/opt/sonarqube/logs
+      - ./sonar/plugins/creedengo-javascript-plugin-3.2.0.jar:/opt/sonarqube/extensions/plugins/creedengo-javascript-plugin-3.2.0.jar:ro
+
+volumes:
+  sonarqube_data:
+  sonarqube_logs:

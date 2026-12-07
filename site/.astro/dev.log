@@ -1,0 +1,44 @@
+{"message":"connected.","label":"vite","level":"info"}
+{"message":"Generated 1ms","label":"types","level":"info"}
+{"message":"connected.","label":"vite","level":"info"}
+{"message":"Syncing content","label":"content","level":"info"}
+{"message":"Synced content","label":"content","level":"info"}
+{"message":"Re-optimizing dependencies because vite config has changed","label":"vite","level":"info"}
+{"message":" astro  v7.2.10 ready in 1898 ms\n┃ Local    http://localhost:4321/\n┃ Network  use --host to expose","label":"SKIP_FORMAT","level":"info"}
+{"message":"watching for file changes...","label":null,"level":"info"}
+{"message":"[200] / 124ms","label":null,"level":"info"}
+{"message":"[200] / 9ms","label":null,"level":"info"}
+{"message":"[200] /javascript/ 9ms","label":null,"level":"info"}
+{"message":"[200] /vuejs-advanced/ 7ms","label":null,"level":"info"}
+{"message":"[200] /angular/ 7ms","label":null,"level":"info"}
+{"message":"Reloaded data from javascript/01-introduction-answers.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from javascript/01-introduction.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/02-composables-directives-answers.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/03-testing-answers.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/03-testing.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/06-router-answers.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/02-composables-directives.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/06-router.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from angular/01-getting-started.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from angular/02-template.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from angular/03-components.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from angular/04-http-rxjs.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from angular/05-router.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from angular/06-services.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from angular/feedback.mdx","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from angular/feedback-thanks.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from angular/resources.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from angular/index.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/07-advanced-components-answers.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/07-advanced-components.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/09-pinia-answers.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/09-pinia.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/11-forms-answers.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/11-forms.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/16-production-answers.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/16-production.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/17-final-project.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/feedback-thanks.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/feedback.mdx","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/index.md","label":"starlight-docs-loader","level":"info"}
+{"message":"Reloaded data from vuejs-advanced/resources.md","label":"starlight-docs-loader","level":"info"}

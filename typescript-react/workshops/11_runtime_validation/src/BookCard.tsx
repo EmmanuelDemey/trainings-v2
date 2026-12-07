@@ -4,8 +4,10 @@
 // book, next to BookSchema, and already out of date. Take the `Book` inferred
 // from the schema instead: a book as the API sends it must be refused.
 
+import type { Book } from "./book";
+
 export interface BookCardProps {
-  book: { title: string; authors: string[]; publishedAt: string; price: number };
+  book: Book;
 }
 
 export function BookCard({ book }: BookCardProps) {
@@ -13,7 +15,7 @@ export function BookCard({ book }: BookCardProps) {
     <article aria-label={book.title}>
       <h2>{book.title}</h2>
       <p>
-        {book.authors.join(', ')} — {new Date(book.publishedAt).getFullYear()}
+        {book.authors.join(', ')} — {book.publishedAd.getFullYear()}
       </p>
       <p>{book.price.toFixed(2)} €</p>
     </article>

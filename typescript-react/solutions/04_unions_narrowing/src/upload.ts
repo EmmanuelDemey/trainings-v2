@@ -4,6 +4,14 @@
 import { assertNever } from './attachments.ts';
 import type { Attachment } from './attachments.ts';
 
+
+type User = {
+  firstName: string;
+  age: number
+}
+
+type UserFirstName = User['age']
+
 export type Upload =
   | { status: 'idle' }
   | { status: 'uploading'; progress: number }

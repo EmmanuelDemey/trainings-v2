@@ -52,8 +52,10 @@ statement, plus one page per template and per key user journey. Encore has two
 pages, one per journey: **My tickets** (`index.html`) and **Book a ticket**
 (`create.html`). Both are in the sample.
 
-Copy this grid:
+Copy this grid — or fill it in right here, on the workshops site: it stays in
+your browser.
 
+:::worksheet[grid]
 | RGAA | What you test | WCAG | Tickets | Book | Site |
 |---|---|---|---|---|---|
 | 1.1 | Each informative image has a text alternative | 1.1.1 | | | |
@@ -74,6 +76,7 @@ Copy this grid:
 | 11.1 | Each form field has a label | 1.3.1, 3.3.2, 4.1.2 | | | |
 | 11.5 | Related fields are grouped (`fieldset`) | 1.3.1 | | | |
 | 12.7 | A skip link to the main content exists | 2.4.1 | | | |
+:::
 
 → **Done when** the grid is in your notes, the two page columns empty.
 
@@ -125,9 +128,11 @@ you cannot justify is not an NC.
 The grid says **what** fails; developers need **how to fix it**. One line per
 issue (an issue on both pages is one line):
 
+:::worksheet[issues]
 | # | Issue | Page | WCAG | RGAA | Fix |
 |---|---|---|---|---|---|
 | 1 | The page language is not declared | both | 3.1.1 (A) | 8.3 | `<html lang="en">` |
+:::
 
 Aim for 10 lines. Then sort them: what **blocks** a task first (a control you
 cannot reach, a form you cannot fill), then what slows it down.

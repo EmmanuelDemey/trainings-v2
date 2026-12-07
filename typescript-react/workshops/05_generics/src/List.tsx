@@ -5,12 +5,12 @@
 import type { Key, ReactNode } from 'react';
 
 /** TODO 1: `List<T>` — `renderItem` and `getKey` receive the type of the items. */
-export interface ListProps {
-  items: any[];
-  getKey: (item: any) => Key;
-  renderItem: (item: any) => ReactNode;
+export interface ListProps<T> {
+  items: T[];
+  getKey: (item: T) => Key;
+  renderItem: (item: T) => ReactNode;
 }
 
-export function List({ items, getKey, renderItem }: ListProps) {
+export function List<T>({ items, getKey, renderItem }: ListProps<T>) {
   return <ul />;
 }
