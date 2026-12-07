@@ -15,7 +15,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@sentry/react": "11.19.0",
+    "@sentry/react": "11.21.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
