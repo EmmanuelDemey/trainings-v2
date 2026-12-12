@@ -161,7 +161,10 @@ POST /_query?format=txt
   `WHERE QSTR("process.name:power*")`
 
 ---
+layout: section
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
+---
 
-# Practical part
+# Workshop 03 — Discover: KQL, Lucene, ES|QL
 
-## Workshop 3 — Discover: KQL, Lucene, ES|QL
+workshops/03_discover/

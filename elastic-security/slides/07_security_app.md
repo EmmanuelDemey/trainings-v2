@@ -146,7 +146,10 @@ At the end of this chapter, you will be able to:
 * Plus every **Kibana dashboard tagged** `Security Solution`
 
 ---
+layout: section
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
+---
 
-# Practical part
+# Workshop 05, part 1 — The Security app
 
-## Workshop 5, part 1 — The Security app
+workshops/05_security_app_rules/

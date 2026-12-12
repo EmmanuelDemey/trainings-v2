@@ -84,7 +84,10 @@ At the end of this chapter, you will be able to:
 * **Permissions** with spaces and roles: read-only for management, all for the SOC
 
 ---
+layout: section
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
+---
 
-# Practical part
+# Workshop 04, part 2 — A SOC dashboard
 
-## Workshop 4, part 2 — A SOC dashboard
+workshops/04_visualizations_dashboards/

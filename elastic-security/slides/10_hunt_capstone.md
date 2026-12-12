@@ -272,7 +272,10 @@ release                       # back on the network
 * **Measure**: hypotheses tested, rules created, mean time to detect
 
 ---
+layout: section
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
+---
 
-# Practical part
+# Workshop 07 — Capstone: the hunt
 
-## Workshop 7 — Capstone: the hunt
+workshops/07_hunt_capstone/

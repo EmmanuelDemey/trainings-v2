@@ -204,7 +204,10 @@ GET /logs-custom-default/_mapping/field/source.ip
 * `source.ip` is mapped as an `ip` — a CIDR query works on it
 
 ---
+layout: section
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
+---
 
-# Practical part
+# Workshop 02 — Elastic Common Schema
 
-## Workshop 2 — Elastic Common Schema
+workshops/02_ecs/

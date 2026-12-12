@@ -141,7 +141,10 @@ FROM .alerts-security.alerts-default
 * **Close the loop**: every closed case improves a rule, an exception or a dashboard
 
 ---
+layout: section
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
+---
 
-# Practical part
+# Workshop 06 — Alerts, Timeline and Cases
 
-## Workshop 6 — Alerts, Timeline and Cases
+workshops/06_alerts_timeline_cases/

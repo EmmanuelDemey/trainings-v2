@@ -276,7 +276,10 @@ POST kbn:/api/detection_engine/rules
 * Version them in Git, test them, deploy them with the CI — the `detection-rules` CLI does it
 
 ---
+layout: section
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
+---
 
-# Practical part
+# Workshop 05, part 2 — Detection rules
 
-## Workshop 5, part 2 — Detection rules
+workshops/05_security_app_rules/

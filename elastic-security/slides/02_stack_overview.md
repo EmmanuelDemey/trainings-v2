@@ -106,7 +106,10 @@ src: ../../elasticsearch-common/slides/fleet/deploy-manage.md
 ---
 
 ---
+layout: section
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
+---
 
-# Practical part
+# Workshop 01 — The lab, Fleet and a first Elastic Agent
 
-## Workshop 1 — The lab, Fleet and a first Elastic Agent
+workshops/01_lab_fleet/

@@ -123,7 +123,10 @@ POST /_query?format=txt
 * `BUCKET(@timestamp, 1 minute)` in the `BY` for a histogram
 
 ---
+layout: section
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
+---
 
-# Practical part
+# Workshop 04, part 1 — Visualizations
 
-## Workshop 4, part 1 — Visualizations
+workshops/04_visualizations_dashboards/
