@@ -414,14 +414,12 @@ Example figures: workshop 02 replaces them with the real baseline of the group. 
 
 ---
 layout: section
-class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
 ---
 
 # Workshop 02 — A baseline of Trailhead
 
 workshops/02_baseline/
-
-`workshops/02_baseline`
 
 <!--
 1 h 15. No code: run the production build of Trailhead, measure the three pages and two journeys with the devtools, the EcoIndex (extension or scripts/measure-url.mjs) and, for those with Docker, GreenFrame. Compare the tools, then set a page budget and a journey budget. Debrief: the gaps between the tools, and why.

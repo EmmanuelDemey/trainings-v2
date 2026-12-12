@@ -656,14 +656,12 @@ Electricity Maps gives live and historical carbon intensity per zone: show Franc
 
 ---
 layout: section
-class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
 ---
 
 # Workshop 04 — A sober API
 
 workshops/04_backend/
-
-`workshops/04_backend`
 
 <!--
 2 h 30. The starter is the solution of workshop 03. Fix in the order of the README: pagination and fields, server-side filters, N+1 (watch the query counter drop), index (EXPLAIN QUERY PLAN), compression, cache and ETag, purge. Measure the JSON of the home before/after: transferred and decoded. Going further: a batch job, and the carbon intensity of the hosting region.

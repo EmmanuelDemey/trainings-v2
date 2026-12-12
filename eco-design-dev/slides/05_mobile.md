@@ -571,14 +571,12 @@ Trailhead needs a list, a page, a location and offline: a PWA covers it, with no
 
 ---
 layout: section
-class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
 ---
 
 # Workshop 05 — An offline-first PWA, and profiling
 
 workshops/05_mobile/
-
-`workshops/05_mobile`
 
 <!--
 2 h. The starter is the solution of workshop 04. Code part (1 h 30): manifest, service worker and its cache strategies, the offline review queue and its batch endpoint, geolocation, lazy routes, reduced motion. Guided part (30 min): profile a journey with Chrome remote devtools, Android Studio or Xcode Instruments, and review the network and background tasks.

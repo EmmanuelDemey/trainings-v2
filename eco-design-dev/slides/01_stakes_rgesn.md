@@ -512,14 +512,12 @@ All values are illustrative hypotheses, to show the mechanics: do not quote them
 
 ---
 layout: section
-class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
 ---
 
 # Workshop 01 — The RGESN scope of Trailhead
 
 workshops/01_rgesn_scope/
-
-`workshops/01_rgesn_scope`
 
 <!--
 45 minutes. No code: run Trailhead, browse it, then go through the 9 families and mark each criterion applicable or not, with a one-line reason. Debrief: which families have the most applicable criteria, and which ones a developer can act on alone.

@@ -298,14 +298,12 @@ An example plan: the solution of workshop 07 has its own. The last line is a pro
 
 ---
 layout: section
-class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
 ---
 
 # Workshop 07 — The RGESN grid and the action plan
 
 workshops/07_compliance/
-
-`workshops/07_compliance`
 
 <!--
 2 h. 45 min of grid, 30 min of re-measure, 20 min of honest reading, 25 min of plan and statement. Run the solution of 06 on port 3000 and the baseline on port 3001. Debrief: each group reads its three honest lists, then its first two actions.

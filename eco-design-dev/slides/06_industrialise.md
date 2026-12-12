@@ -510,14 +510,12 @@ Illustrative figures: the real ones come from workshop 07. Ask the room to rewri
 
 ---
 layout: section
-class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
 ---
 
 # Workshop 06 — Eco-design in the CI
 
 workshops/06_ci/
-
-`workshops/06_ci`
 
 <!--
 1 h 45. The starter is the solution of workshop 05, plus a few creedengo anti-patterns. Steps: the ESLint config and the creedengo test, the bundle budget (checkBundle + budget.json + npm run budget), the GitHub Actions workflow, the Definition of Done. Optional with Docker: SonarQube with the creedengo plugin.

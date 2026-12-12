@@ -883,14 +883,12 @@ Benchmarks of "the greenest framework" measure toy apps: the app's own code and 
 
 ---
 layout: section
-class: text-white bg-gradient-to-br from-emerald-600 to-teal-700
+class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
 ---
 
 # Workshop 03 — A sober front-end
 
 workshops/03_frontend/
-
-`workshops/03_frontend`
 
 <!--
 2 h 30. Run `npm test`: everything is red. Fix in the order of the README: images first (the biggest gain), then fonts, libraries, facades, polling, FAQ. Measure the home and a trail page before and after with the protocol of workshop 02. Going further: prerender About and compare the EcoIndex static vs client.
