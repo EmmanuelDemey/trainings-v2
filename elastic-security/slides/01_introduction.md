@@ -46,7 +46,7 @@ At the end of these three days, you will be able to:
 |-----|----------|-----------|
 | **1** | Stack overview, Fleet and Elastic Agent · Elastic Common Schema · Discover | 1 · 2 · 3 |
 | **2** | Visualizations · Dashboards · The Security app · Detection rules | 4 · 5 |
-| **3** | Alerts, Timeline and Cases · Threat hunting capstone | 6 · 7 |
+| **3** | Alerts, Timeline and Cases · Elastic Defend · Threat hunting capstone | 6 · 7 · 8 |
 
 ---
 

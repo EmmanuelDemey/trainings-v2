@@ -34,4 +34,5 @@ shown.
 | 2 | 4 | `04_visualizations_dashboards/` | Lens, formulas, SOC dashboard, controls, drilldown |
 | 2 | 5 | `05_security_app_rules/` | Hosts, Users, Network; KQL, threshold, EQL, ES\|QL rules |
 | 3 | 6 | `06_alerts_timeline_cases/` | Alert triage, Timeline, Cases; *optional*: push the case to TheHive |
-| 3 | 7 | `07_hunt_capstone/` | Capstone: four hunting missions, alone then in teams |
+| 3 | 7 | `07_elastic_defend/` | Elastic Defend: deploy it on a Linux host, malware prevent/detect, blocklist, response actions |
+| 3 | 8 | `08_hunt_capstone/` | Capstone: four hunting missions, alone then in teams |

@@ -1,0 +1,34 @@
+# Le poste à protéger du TP 7 : une Debian 12 avec systemd, où l'on installe un
+# Elastic Agent et son intégration Elastic Defend.
+#
+#   docker compose up -d --build --wait          (après la stack du lab, dans ../lab/)
+#
+# Elastic Defend n'est pas supporté dans l'image conteneur d'Elastic Agent : il
+# veut un vrai service systemd et l'accès au noyau (eBPF, cgroups). D'où ce
+# conteneur privilégié qui démarre systemd — un poste Linux jetable, pas un
+# modèle pour la production.
+#
+# Il rejoint le réseau du lab : l'agent y joint http://fleet-server:8220 et
+# http://elasticsearch:9200.
+name: elastic-security-endpoint
+
+services:
+  endpoint:
+    build: .
+    image: elastic-security-endpoint:9.5.6
+    hostname: ws-lab-01
+    privileged: true
+    cgroup: host
+    tmpfs: [/run, /run/lock, /tmp]
+    volumes:
+      - /sys/fs/cgroup:/sys/fs/cgroup:rw
+    networks: [lab]
+    healthcheck:
+      test: ["CMD-SHELL", "systemctl is-system-running | grep -qE 'running|degraded'"]
+      interval: 5s
+      retries: 30
+
+networks:
+  lab:
+    name: elastic-security-lab_default
+    external: true

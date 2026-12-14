@@ -250,7 +250,7 @@ POST /_query?format=txt
 **Rules** → **MITRE ATT&CK® coverage** : vos quatre règles couvrent Execution, Credential Access et Exfiltration. Quelles tactiques du jeu de données restent sans règle ?
 
 :::hint[Réponse]
-Command and Control (le beacon), Discovery (`whoami`, `net group`), Lateral Movement (SMB vers `10.0.0.20`), Credential Access par dump LSASS — le TP 7 les chasse.
+Command and Control (le beacon), Discovery (`whoami`, `net group`), Lateral Movement (SMB vers `10.0.0.20`), Credential Access par dump LSASS — le TP 8 les chasse.
 :::
 
 ## Critères de succès

@@ -1,4 +1,4 @@
-# TP 7 — Capstone : la chasse
+# TP 8 — Capstone : la chasse
 
 > Quatre missions de threat hunting sur le jeu du lab, seul puis en équipe : trouver les beacons, les objectifs de l'adversaire, dérouler la kill chain, et relier les deux intrusions.
 

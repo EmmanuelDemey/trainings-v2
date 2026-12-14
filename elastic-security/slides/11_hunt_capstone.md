@@ -3,7 +3,7 @@ layout: cover
 background: https://cover.sli.dev
 ---
 
-# 10 - Threat hunting capstone
+# 11 - Threat hunting capstone
 
 ---
 
@@ -276,6 +276,6 @@ layout: section
 class: workshop-cover text-white bg-gradient-to-br from-emerald-700 to-teal-800
 ---
 
-# Workshop 07 — Capstone: the hunt
+# Workshop 08 — Capstone: the hunt
 
-workshops/07_hunt_capstone/
+workshops/08_hunt_capstone/

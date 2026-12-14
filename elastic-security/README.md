@@ -18,7 +18,7 @@ training.config.mjs
 |-----|----------|
 | 1 | Introduction · Stack overview, Fleet and Elastic Agent · Elastic Common Schema · Discover |
 | 2 | Visualizations · Dashboards · The Security app · Detection rules |
-| 3 | Alerts, Timeline and Cases · Threat hunting capstone · Summary |
+| 3 | Alerts, Timeline and Cases · Elastic Defend · Threat hunting capstone · Summary |
 
 ## What is shared with elasticsearch
 
@@ -75,7 +75,7 @@ rules, cases) is done in the UI and not replayed; its requests are marked
 docker build -t training-es ../elasticsearch-common/ci && docker run -d --rm --name training-es -p 9200:9200 training-es
 export ES_PASSWORD=training
 node ../scripts/check-console.mjs .            # everything
-node ../scripts/check-console.mjs . 07_hunt    # one file
+node ../scripts/check-console.mjs . 08_hunt    # one file
 ```
 
 The lab dataset is the setup of every workshop from the second one, and the
