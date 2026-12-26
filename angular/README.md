@@ -26,12 +26,12 @@ chapter 3, `workshops/03_…/` is workshop 3; `10_…` comes after `9_…`. A
 name that starts with `_` is turned off — kept on disk, left out of the deck, the
 site, the PDFs and the ZIPs. There is no list to maintain anywhere else.
 
-The chapters and the workshops are **not** numbered alike: the eleven chapters
-(introduction, templates, components, directives, forms, services, RxJS, HTTP,
-router, tests, tooling) are covered by six workshops that build **one**
+The chapters and the workshops are **not** numbered alike: the twelve chapters
+(introduction, templates, signals, components, directives, forms, services, RxJS,
+HTTP, router, tests, tooling) are covered by six workshops that build **one**
 application, from `ng new` to a shared state service — see
-[`workshops/README.md`](workshops/README.md). Forms, directives, tests and
-tooling have no workshop of their own.
+[`workshops/README.md`](workshops/README.md). Signals, forms, directives,
+tests and tooling have no workshop of their own.
 
 There are **no solutions** (`solutions: false` in
 [`training.config.mjs`](training.config.mjs)): the first workshop *is* creating

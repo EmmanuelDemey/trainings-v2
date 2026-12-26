@@ -21,7 +21,7 @@ export default defineConfig({
       class: 'text-center',
       highlighter: 'shiki',
       lineNumbers: false,
-      info: '## Angular\nAngular 22 training — templates, components, forms, services, RxJS, HTTP and the router.\n',
+      info: '## Angular\nAngular 22 training — templates, signals, components, forms, services, RxJS, HTTP and the router.\n',
       drawings: { persist: false },
       transition: 'slide-left',
       css: 'unocss',
