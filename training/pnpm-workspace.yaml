@@ -11,3 +11,9 @@ allowBuilds:
   esbuild: false
   playwright-chromium: false
   puppeteer: false
+
+# Security fixes (Trivy) of transitive dependencies that nothing else pulls yet.
+# monaco-editor pins dompurify to an exact version, hence an override; drop it
+# once @slidev/cli brings a monaco-editor that depends on 3.5.0 or later.
+overrides:
+  dompurify: ^3.5.0

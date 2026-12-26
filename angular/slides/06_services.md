@@ -181,19 +181,6 @@ export const appConfig: ApplicationConfig = {
 
 ---
 
-# Reactivité - Signals
-
-- Introduite en _Developer Preview_ dans Angular 16, l'API des **Signals** est stable depuis Angular 17
-  - signal
-  - computed
-  - input, model, output
-  - viewChild, viewChildren, contentChild, contentChildren
-  - linkedSignal
-  - resource, rxResource, httpResource — stables depuis Angular 22
-- C'est aujourd'hui le modèle de réactivité par défaut d'Angular : les formulaires (**Signal Forms**) et le router (**isActive**) exposent eux aussi des `Signal`
-
----
-
 # Reactivité - httpResource
 
 - **httpResource** déclare une requête HTTP **à partir de Signals** : elle est rejouée automatiquement lorsque l'un d'eux change

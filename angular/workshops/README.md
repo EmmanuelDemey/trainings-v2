@@ -26,8 +26,10 @@ project at the end of the previous workshop rather than to rebuild it in a hurry
 
 ## What the workshops do not cover
 
-The deck has two sections with no workshop of their own: **Forms** (template-driven
-and reactive forms, custom validators) and **Tests**. The search field of workshop 3
+Several sections of the deck have no workshop of their own, among them **Signals**,
+**Forms** (template-driven and reactive forms, custom validators) and **Tests**.
+Signals are practised along the way: the inputs of workshop 3 are signals, and its
+"Going further" section turns the filtered list into a `computed()`. The search field of workshop 3
 is the only form in the six exercises, and it is deliberately hand-wired rather than
 built with `FormControl` — so that the difference is visible when the deck gets
 there. If your session has the time, the natural place to add reactive forms is
