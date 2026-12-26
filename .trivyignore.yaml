@@ -14,6 +14,19 @@ vulnerabilities:
       - pkg:npm/image-size@1.2.1
     statement: Transitive (pptxgenjs ^1); fixed only in a major; reads our own slide images only.
 
+  # Pulled by htmlparser2 10 (^3.2.2), behind the @slidev/cli that training/ pins.
+  # Fixed in domutils 4 only, a major that htmlparser2 10 does not accept; at
+  # build time it parses nothing but our own slides. Drop it with the next
+  # @slidev/cli that moves to htmlparser2 12.
+  - id: CVE-2026-145164
+    purls:
+      - pkg:npm/domutils@3.2.2
+    statement: Transitive (htmlparser2 10); fixed only in a major; parses our own slides only.
+  - id: CVE-2026-145165
+    purls:
+      - pkg:npm/domutils@3.2.2
+    statement: Transitive (htmlparser2 10); fixed only in a major; parses our own slides only.
+
 misconfigurations:
   # The starters of the React "Docker" workshop are naive ON PURPOSE: running as
   # root, no securityContext — the learners fix them (see the TODOs in each
@@ -56,3 +69,11 @@ misconfigurations:
     paths:
       - elasticsearch-common/ci/Dockerfile
     statement: Throwaway CI cluster; `training` is a public, documented password.
+
+  # The fake endpoint of the Elastic Defend workshop: a container that boots
+  # systemd (/sbin/init), as Elastic Agent installs itself as a service. Both
+  # need root.
+  - id: DS-0002
+    paths:
+      - elastic-security/workshops/07_elastic_defend/endpoint/Dockerfile
+    statement: Simulated host; systemd and the Elastic Agent installer need root.
