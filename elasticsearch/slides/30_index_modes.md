@@ -14,7 +14,7 @@ By the end of this sequence (**~45 min**), you will be able to:
 - **Explain** what an index mode changes: `_source`, sort, codec, what is indexed
 - **Choose** between `standard`, `logsdb`, `time_series` and `lookup`
 - **Try** the **Columnar mode** of 9.5 (`columnar`, `logsdb_columnar` — **technical preview**)
-- **Know** its limits: no partial updates, no optimistic concurrency, strings as `keyword`
+- **Know** its limits: strings as `keyword`, and no partial updates without sequence numbers
 
 > Chapter 20 introduced LogsDB and TSDS on data streams: here, the modes side by side.
 
@@ -121,7 +121,7 @@ GET /events-*/_settings?include_defaults=true&filter_path=*.settings.index.mode,
 | `logsdb` | Logs, events | Synthetic | Index sort, `best_compression`, `host.name`… (chapter 20) |
 | `time_series` | Metrics (TSDS) | Synthetic | Dimensions + metrics, `_id` computed, downsampling |
 | `lookup` | Reference data of `LOOKUP JOIN` | Stored | One shard, on every node (chapter 12) |
-| `columnar` (**9.5, preview**) | Analytics: wide tables, aggregations, ES\|QL | Synthetic | Column store, no sequence numbers |
+| `columnar` (**9.5, preview**) | Analytics: wide tables, aggregations, ES\|QL | Synthetic | Column store; no sequence numbers in 9.5 |
 | `logsdb_columnar` (**9.5, preview**) | Logs read mostly by ES\|QL | Synthetic | LogsDB defaults + the column store |
 
 ---
@@ -195,13 +195,19 @@ GET /events-columnar/_mapping/field/user_agent
 
 ---
 
-# Columnar mode: no sequence numbers
+# Columnar mode: without sequence numbers
 
-A columnar index keeps **no sequence numbers**: every write answers `"_seq_no": -2`.
+`index.disable_sequence_numbers` saves storage: `true` by default in the columnar modes of **9.5**, `false` since **9.6**.
 
 <!-- ci: expect-error -->
 ```json
-POST /events-columnar/_update/1
+PUT /facts
+{ "settings": { "index.mode": "columnar", "index.disable_sequence_numbers": true, "number_of_replicas": 0 } }
+
+PUT /facts/_doc/1
+{ "status": 200 }
+
+POST /facts/_update/1
 { "doc": { "status": 201 } }
 ```
 
@@ -209,11 +215,13 @@ POST /events-columnar/_update/1
 
 <!-- ci: expect-error -->
 ```json
-PUT /events-columnar/_doc/1?if_seq_no=0&if_primary_term=1
-{ "message": "GET /home 200" }
+PUT /facts/_doc/1?if_seq_no=0&if_primary_term=1
+{ "status": 200 }
 ```
 
 `o_c_c_not_supported_exception`: no optimistic concurrency control (chapter 4)
+
+- Every write answers `"_seq_no": -2`. Experimental, **static**: set it at creation, do not rely on the default
 
 ---
 
@@ -233,7 +241,7 @@ DELETE /events-columnar/_doc/2
 ```
 
 - **Indexing**, **replacing** a whole document by its `_id`, **deleting**: yes
-- `_update`, `if_seq_no`/`if_primary_term`: no — a column store is not made to change records one by one
+- `_update`, `if_seq_no`/`if_primary_term`: only **with** sequence numbers — and a column store is not made to change records one by one
 - Data that is **appended**, then read in bulk: logs, events, facts. Not a shopping cart.
 
 ---
@@ -306,7 +314,7 @@ POST /analytics-web/_doc
 
 # Quiz
 
-**A team stores shopping carts in a `columnar` index: each click on « add to cart » calls `_update`. What happens?**
+**A team stores shopping carts in a `columnar` index created with `index.disable_sequence_numbers: true`: each click on « add to cart » calls `_update`. What happens?**
 
 - A) It works, but more slowly
 - B) Every `_update` fails: the index keeps no sequence numbers
