@@ -52,7 +52,7 @@ POST /products/_bulk?refresh=true
 {"index":{"_id":"4"}}
 {"name":"Insulated winter parka","description":"Heavy synthetic insulation and a fur-lined hood: built for freezing city winters.","category":"jackets","brand":"Urbano","price":139.0,"in_stock":true}
 {"index":{"_id":"5"}}
-{"name":"Trail running shoes","description":"Grippy outsole and a breathable mesh upper for fast runs on rocky paths.","category":"shoes","brand":"Trailhead","price":119.0,"in_stock":true}
+{"name":"Trail running shoes","description":"Grippy shoes with a breathable mesh upper for fast runs on rocky paths.","category":"shoes","brand":"Trailhead","price":119.0,"in_stock":true}
 {"index":{"_id":"6"}}
 {"name":"Leather hiking boots","description":"Sturdy waterproof boots with ankle support for long hikes on rough terrain.","category":"shoes","brand":"Summit","price":169.0,"in_stock":true}
 {"index":{"_id":"7"}}
@@ -202,7 +202,7 @@ Each field of `highlight.fields` has its own `type`. The highlighter of a `seman
         "_id": "5",
         "highlight": {
           "name": [ "<em>Trail</em> running shoes" ],
-          "description_semantic": [ "Grippy outsole and a breathable mesh upper for fast runs on rocky paths." ]
+          "description_semantic": [ "Grippy shoes with a breathable mesh upper for fast runs on rocky paths." ]
         }
       }
     ]

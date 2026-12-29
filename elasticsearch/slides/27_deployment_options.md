@@ -131,6 +131,7 @@ No cluster to size: you create a **project**, Elastic runs it.
 
 # Which one am I on?
 
+<!-- ci: no-compare -->
 ```json
 GET /
 ```

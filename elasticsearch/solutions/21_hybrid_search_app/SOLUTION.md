@@ -208,7 +208,7 @@ POST /products/_search
         "_id": "5",
         "highlight": {
           "name": [ "<em>Trail</em> running shoes" ],
-          "description_semantic": [ "Grippy outsole and a breathable mesh upper for fast runs on rocky paths." ]
+          "description_semantic": [ "Grippy shoes with a breathable mesh upper for fast runs on rocky paths." ]
         }
       }
     ]
