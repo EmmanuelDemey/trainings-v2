@@ -1,7 +1,7 @@
 // node --test scripts/
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { clusterName, consoleSteps, fixtureOf, fixturePath, mismatches, runSteps, solutionPath, staleImages, wipe } from './check-console.mjs';
+import { clusterName, consoleSteps, fixtureOf, fixturePath, mismatches, onVersion, runSteps, solutionPath, staleImages, wipe } from './check-console.mjs';
 
 const fence = (lang, body) => `\`\`\`${lang}\n${body}\n\`\`\``;
 
@@ -320,4 +320,13 @@ test('a wipe deletes the users and roles a workshop created, not the built-in on
 test('the cluster replayed against is named after its distribution and version', () => {
   assert.equal(clusterName({ version: { number: '9.2.0', build_flavor: 'default' } }), 'Elasticsearch 9.2.0');
   assert.equal(clusterName({ version: { number: '3.9.0', distribution: 'opensearch' } }), 'OpenSearch 3.9.0');
+});
+
+test('an expected result showing the pinned version expects the version of the cluster', () => {
+  const step = (number) => ({ line: 1, expected: { version: { distribution: 'opensearch', number } } });
+
+  assert.deepEqual(onVersion([step('3.9.0')], '3.9.0', '3.10.1'), [step('3.10.1')]);
+  // Neither the pin nor the cluster: a result the last bump forgot, still checked.
+  assert.deepEqual(onVersion([step('3.8.0')], '3.9.0', '3.10.1'), [step('3.8.0')]);
+  assert.deepEqual(onVersion([{ line: 1, expected: undefined }], '3.9.0', '3.10.1'), [{ line: 1, expected: undefined }]);
 });

@@ -384,6 +384,25 @@ export function clusterName(info) {
   return `${name} ${info.version?.number}`;
 }
 
+/**
+ * The steps with the version ci/Dockerfile pins replaced, in their expected
+ * results, by the one of the cluster: `GET /` answers with the latter when the
+ * replay runs on the latest release rather than on the pin. Any other version is
+ * left as is, so a result the last bump forgot still fails.
+ */
+export function onVersion(steps, pinned, actual) {
+  const swap = (value) => {
+    if (value === pinned) return actual;
+    if (Array.isArray(value)) return value.map(swap);
+    if (value !== null && typeof value === 'object') {
+      return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, swap(item)]));
+    }
+    return value;
+  };
+  if (!pinned || !actual) return steps;
+  return steps.map((step) => (step.expected === undefined ? step : { ...step, expected: swap(step.expected) }));
+}
+
 /** Resolves once the cluster answers, for up to `seconds`: a container takes a while to start. */
 async function ready(es, seconds = 180) {
   for (let elapsed = 0; elapsed < seconds; elapsed += 3) {
@@ -435,10 +454,11 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       if (github) console.log(`::error file=${file.slice(process.cwd().length + 1)},line=${line}::${image} is not the pinned ${pinned}`);
     }
     if (stale.length) failed++;
-    const steps = consoleSteps(markdown);
+    const stepsOf = (text) => onVersion(consoleSteps(text), pinned, info.version?.number);
+    const steps = stepsOf(markdown);
     // A workshop's solution runs right after its README, on what the setup created.
     const solution = solutionPath(dir, name);
-    const solutionSteps = solution && existsSync(solution) ? consoleSteps(await readFile(solution, 'utf8')) : [];
+    const solutionSteps = solution && existsSync(solution) ? stepsOf(await readFile(solution, 'utf8')) : [];
     if (steps.length + solutionSteps.length === 0) continue;
     await wipe(es);
     const fixture = fixturePath(dir, name);
